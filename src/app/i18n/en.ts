@@ -31,6 +31,7 @@ export const en: Content = {
   },
   navLabel: 'Main',
   languagesLabel: 'Languages',
+  moreLanguages: 'More languages',
 
   home: {
     bio: [
@@ -111,7 +112,7 @@ export const en: Content = {
       victorvento: {
         name: 'victorvento.net',
         description:
-          'This site: a plain, text-first personal site in six languages. Angular 21 with standalone components and signals, prerendered to static HTML at build time and served from Netlify.',
+          'This site: a plain, text-first personal site in 33 languages. Angular 21 with standalone components and signals, prerendered to static HTML at build time and served from Netlify.',
         highlights: [
           'Every route is prerendered, so pages load as plain HTML and are fully indexable by search engines',
           'Per-page titles, descriptions, canonical URLs, hreflang links and structured data; sitemap generated after each build',

@@ -33,6 +33,7 @@ export const zh: Content = {
   },
   navLabel: '主导航',
   languagesLabel: '语言',
+  moreLanguages: '更多语言',
 
   home: {
     bio: [
@@ -112,7 +113,7 @@ export const zh: Content = {
       victorvento: {
         name: 'victorvento.net',
         description:
-          '也就是本站：一个简洁、以文字为主的个人网站，提供六种语言。基于 Angular 21，使用独立组件（standalone components）和 Signals，构建时预渲染为静态 HTML，托管在 Netlify 上。',
+          '也就是本站：一个简洁、以文字为主的个人网站，提供 33 种语言。基于 Angular 21，使用独立组件（standalone components）和 Signals，构建时预渲染为静态 HTML，托管在 Netlify 上。',
         highlights: [
           '所有路由都经过预渲染，页面以纯 HTML 加载，可被搜索引擎完整索引',
           '每个页面都有独立的标题、描述、规范链接（canonical URL）、hreflang 链接和结构化数据；每次构建后自动生成站点地图',

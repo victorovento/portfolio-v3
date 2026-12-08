@@ -20,7 +20,7 @@ h1 { font-size: 1.75rem; margin: 2.5rem 0 1rem; }
 h2 { font-size: 1.25rem; margin: 2.25rem 0 0.5rem; }
 h3 { font-size: 1rem; margin: 1.5rem 0 0.25rem; }
 
-ul, ol { padding-left: 1.25rem; }
+ul, ol { padding-inline-start: 1.25rem; }
 li { margin: 0.3rem 0; }
 
 .meta, time, code, pre {
@@ -30,6 +30,9 @@ li { margin: 0.3rem 0; }
 
 hr { border: 0; border-top: 1px solid #ccc; margin: 3rem 0 1rem; }
 footer { color: #555; font-size: 0.875rem; }
+footer details { margin: 0.5rem 0 1rem; }
+footer summary { cursor: pointer; }
+footer details nav { margin-top: 0.5rem; }
 
 @media (prefers-color-scheme: dark) {
   body { background: #111; color: #e6e6e6; }

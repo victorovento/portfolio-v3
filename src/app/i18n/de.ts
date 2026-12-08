@@ -31,6 +31,7 @@ export const de: Content = {
   },
   navLabel: 'Hauptnavigation',
   languagesLabel: 'Sprachen',
+  moreLanguages: 'Weitere Sprachen',
 
   home: {
     bio: [
@@ -111,7 +112,7 @@ export const de: Content = {
       victorvento: {
         name: 'victorvento.net',
         description:
-          'Diese Website: eine schlichte, textorientierte persönliche Website in sechs Sprachen. Angular 21 mit Standalone Components und Signals, beim Build zu statischem HTML vorgerendert und über Netlify ausgeliefert.',
+          'Diese Website: eine schlichte, textorientierte persönliche Website in 33 Sprachen. Angular 21 mit Standalone Components und Signals, beim Build zu statischem HTML vorgerendert und über Netlify ausgeliefert.',
         highlights: [
           'Jede Route ist vorgerendert, daher laden die Seiten als reines HTML und sind von Suchmaschinen vollständig indexierbar',
           'Eigene Titel, Beschreibungen, kanonische URLs, hreflang-Links und strukturierte Daten pro Seite; die Sitemap wird nach jedem Build erzeugt',

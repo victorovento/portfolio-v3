@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
-import { CONTENT } from './i18n/content';
-import { setLang } from './i18n/i18n.service';
+import { pageTitle, setLang } from './i18n/i18n.service';
 import { Lang, LANGS } from './i18n/langs';
 import { PageId } from './i18n/types';
 import { SeoData } from './seo';
@@ -15,35 +14,30 @@ const PAGES: { id: PageId; path: string; load: () => Promise<any> }[] = [
   { id: 'contact', path: 'contact', load: () => import('./pages/contact.page').then((m) => m.ContactPage) },
 ];
 
-const notFound = () => import('./pages/not-found.page').then((m) => m.NotFoundPage);
+const notFound = {
+  title: pageTitle('notFound'),
+  data: { page: 'notFound', path: null } satisfies SeoData,
+  loadComponent: () => import('./pages/not-found.page').then((m) => m.NotFoundPage),
+};
 
-/** The same pages for every language; English at the root, others under /<lang>. */
-function pagesFor(lang: Lang): Routes {
-  const c = CONTENT[lang];
-  const seo = (data: SeoData) => data;
-  const notFoundRoute = {
-    title: `${c.notFound.title} | Victor Vento`,
-    data: seo({ lang, path: null, description: c.meta.descriptions.notFound, noindex: true }),
-    loadComponent: notFound,
-  };
-  return [
-    ...PAGES.map((p) => ({
-      path: p.path,
-      title: p.id === 'home' ? c.meta.homeTitle : `${c.nav[p.id]} | Victor Vento`,
-      data: seo({ lang, path: '/' + p.path, description: c.meta.descriptions[p.id] }),
-      loadComponent: p.load,
-    })),
-    // Prerendered to <lang>/404/index.html; Netlify serves it for unknown URLs (see public/_redirects).
-    { path: '404', ...notFoundRoute },
-    { path: '**', ...notFoundRoute },
-  ];
-}
-
-export const routes: Routes = [
-  ...LANGS.filter((l) => l !== 'en').map((lang) => ({
-    path: lang,
-    canActivate: [setLang(lang)],
-    children: pagesFor(lang),
+/** The same pages for every language. */
+const pages: Routes = [
+  ...PAGES.map((p) => ({
+    path: p.path,
+    title: pageTitle(p.id),
+    data: { page: p.id, path: '/' + p.path } satisfies SeoData,
+    loadComponent: p.load,
   })),
-  { path: '', canActivate: [setLang('en')], children: pagesFor('en') },
+  // Prerendered to <lang>/404/index.html; Netlify serves it for unknown URLs
+  // (rules written by scripts/postbuild.mjs).
+  { path: '404', ...notFound },
+  { path: '**', ...notFound },
+];
+
+const section = (lang: Lang) => ({ canActivate: [setLang(lang)], children: pages });
+
+// English at the root, every other language under /<lang>.
+export const routes: Routes = [
+  ...LANGS.filter((l) => l !== 'en').map((lang) => ({ path: lang, ...section(lang) })),
+  { path: '', ...section('en') },
 ];

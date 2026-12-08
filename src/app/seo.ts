@@ -3,17 +3,15 @@ import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRouteSnapshot, RouterStateSnapshot, TitleStrategy } from '@angular/router';
 import { I18n } from './i18n/i18n.service';
 import { Lang, LANG_INFO, LANGS, localPath } from './i18n/langs';
+import { PageId } from './i18n/types';
 
 export const SITE_URL = 'https://victorvento.net';
 
-/** Route `data` read by the SEO strategy. */
+/** Route `data` read by the SEO strategy (the language comes from I18n). */
 export interface SeoData {
-  lang: Lang;
-  /** Page path without the language prefix ('/projects'); null for the 404 page. */
+  page: PageId | 'notFound';
+  /** Page path without the language prefix ('/projects'); null for the 404 page, which is noindex. */
   path: string | null;
-  description: string;
-  /** Keep the page out of search results (the 404 page). */
-  noindex?: boolean;
 }
 
 /** Netlify serves each page from its folder and 301s /page to /page/, so URLs carry the slash. */
@@ -32,20 +30,23 @@ export class SeoTitleStrategy extends TitleStrategy {
   private readonly i18n = inject(I18n);
 
   override updateTitle(state: RouterStateSnapshot) {
-    const data = deepest(state.root).data as SeoData;
+    const { page, path } = deepest(state.root).data as SeoData;
+    const lang = this.i18n.lang();
+    const description = this.i18n.t().meta.descriptions[page];
     const title = this.buildTitle(state) ?? 'Victor Vento';
-    const { lang, path } = data;
     this.i18n.page.set(path ?? '/');
 
-    this.doc.documentElement.setAttribute('lang', LANG_INFO[lang].tag);
+    const html = this.doc.documentElement;
+    html.setAttribute('lang', LANG_INFO[lang].tag);
+    html.setAttribute('dir', LANG_INFO[lang].rtl ? 'rtl' : 'ltr');
     this.title.setTitle(title);
-    this.meta.updateTag({ name: 'description', content: data.description });
-    this.meta.updateTag({ name: 'robots', content: data.noindex ? 'noindex, follow' : 'index, follow' });
+    this.meta.updateTag({ name: 'description', content: description });
+    this.meta.updateTag({ name: 'robots', content: path === null ? 'noindex, follow' : 'index, follow' });
     this.meta.updateTag({ property: 'og:title', content: title });
-    this.meta.updateTag({ property: 'og:description', content: data.description });
+    this.meta.updateTag({ property: 'og:description', content: description });
     this.meta.updateTag({ property: 'og:locale', content: LANG_INFO[lang].og });
     this.meta.updateTag({ name: 'twitter:title', content: title });
-    this.meta.updateTag({ name: 'twitter:description', content: data.description });
+    this.meta.updateTag({ name: 'twitter:description', content: description });
 
     this.doc.head.querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]').forEach((l) => l.remove());
     if (path === null) return;

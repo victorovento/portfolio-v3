@@ -35,6 +35,7 @@ export const es: Content = {
   },
   navLabel: 'Principal',
   languagesLabel: 'Idiomas',
+  moreLanguages: 'Más idiomas',
 
   home: {
     bio: [
@@ -115,7 +116,7 @@ export const es: Content = {
       victorvento: {
         name: 'victorvento.net',
         description:
-          'Este sitio: una web personal sencilla, centrada en el texto y en seis idiomas. Angular 21 con componentes standalone y signals, prerenderizado a HTML estático al compilar y servido desde Netlify.',
+          'Este sitio: una web personal sencilla, centrada en el texto y en 33 idiomas. Angular 21 con componentes standalone y signals, prerenderizado a HTML estático al compilar y servido desde Netlify.',
         highlights: [
           'Todas las rutas se prerenderizan, así que las páginas cargan como HTML simple y los buscadores pueden indexarlas por completo',
           'Títulos, descripciones, URL canónicas, enlaces hreflang y datos estructurados por página; el sitemap se genera tras cada compilación',

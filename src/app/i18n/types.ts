@@ -36,6 +36,8 @@ export interface Content {
   /** Accessible names for the two navigation bars. */
   navLabel: string;
   languagesLabel: string;
+  /** Label of the footer's expandable list with the remaining languages. */
+  moreLanguages: string;
 
   home: {
     bio: string[];

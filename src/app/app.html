@@ -13,13 +13,25 @@
 <footer>
   <hr />
   <nav [attr.aria-label]="t().languagesLabel">
-    @for (l of langs; track l) {
+    @for (l of footerLangs; track l) {
       @if (l === i18n.lang()) {
-        <b [attr.lang]="info[l].tag">{{ info[l].name }}</b>
+        <b [attr.lang]="info[l].tag" [attr.dir]="info[l].rtl ? 'rtl' : null">{{ info[l].name }}</b>
       } @else {
-        <a [routerLink]="localPath(l, i18n.page())" [attr.hreflang]="info[l].tag" [attr.lang]="info[l].tag">{{ info[l].name }}</a>
+        <a [routerLink]="localPath(l, i18n.page())" [attr.hreflang]="info[l].tag" [attr.lang]="info[l].tag" [attr.dir]="info[l].rtl ? 'rtl' : null">{{ info[l].name }}</a>
       }
     }
   </nav>
+  <details>
+    <summary>{{ t().moreLanguages }}</summary>
+    <nav [attr.aria-label]="t().moreLanguages">
+      @for (l of moreLangs; track l) {
+        @if (l === i18n.lang()) {
+          <b [attr.lang]="info[l].tag" [attr.dir]="info[l].rtl ? 'rtl' : null">{{ info[l].name }}</b>
+        } @else {
+          <a [routerLink]="localPath(l, i18n.page())" [attr.hreflang]="info[l].tag" [attr.lang]="info[l].tag" [attr.dir]="info[l].rtl ? 'rtl' : null">{{ info[l].name }}</a>
+        }
+      }
+    </nav>
+  </details>
   <p>© {{ year }} {{ name }} · <a [href]="'mailto:' + email">{{ email }}</a></p>
 </footer>

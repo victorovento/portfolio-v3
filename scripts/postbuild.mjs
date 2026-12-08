@@ -1,14 +1,29 @@
 // Runs after `ng build` on the static output in dist/portfolio/browser:
 //  - copies the prerendered 404 page to /404.html (what static hosts serve
 //    for unknown URLs)
+//  - appends a Netlify 404 rule per language folder to _redirects, so unknown
+//    URLs under /es/ get the Spanish 404 page, and so on
 //  - writes sitemap.xml from the pages that were actually prerendered
-import { copyFile, readdir, stat, writeFile } from 'node:fs/promises';
+import { appendFile, copyFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const SITE = 'https://victorvento.net';
 const DIST = new URL('../dist/portfolio/browser/', import.meta.url).pathname;
 
 await copyFile(join(DIST, '404/index.html'), join(DIST, '404.html'));
+
+const langDirs = [];
+for (const entry of await readdir(DIST, { withFileTypes: true })) {
+  if (!entry.isDirectory()) continue;
+  try {
+    await stat(join(DIST, entry.name, '404/index.html'));
+    langDirs.push(entry.name);
+  } catch {}
+}
+await appendFile(
+  join(DIST, '_redirects'),
+  langDirs.sort().map((l) => `/${l}/*  /${l}/404/index.html  404`).join('\n') + '\n',
+);
 
 // Every folder with an index.html is a page (skip the 404 page).
 async function pages(dir, prefix = '') {
@@ -35,4 +50,4 @@ ${urls.map((u) => `  <url><loc>${SITE}${u === "/" ? "/" : u + "/"}</loc><lastmod
 </urlset>
 `,
 );
-console.log(`postbuild: 404.html + sitemap.xml (${urls.length} pages)`);
+console.log(`postbuild: 404.html, ${langDirs.length} language 404 rules, sitemap.xml (${urls.length} pages)`);

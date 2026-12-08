@@ -31,6 +31,7 @@ export const ja: Content = {
   },
   navLabel: 'メイン',
   languagesLabel: '言語',
+  moreLanguages: 'その他の言語',
 
   home: {
     bio: [
@@ -111,7 +112,7 @@ export const ja: Content = {
       victorvento: {
         name: 'victorvento.net',
         description:
-          'このサイト。6言語に対応した、テキスト中心のシンプルな個人サイト。スタンドアロンコンポーネントとSignalsを使ったAngular 21で構築し、ビルド時に静的HTMLとしてプリレンダリングしてNetlifyから配信。',
+          'このサイト。33言語に対応した、テキスト中心のシンプルな個人サイト。スタンドアロンコンポーネントとSignalsを使ったAngular 21で構築し、ビルド時に静的HTMLとしてプリレンダリングしてNetlifyから配信。',
         highlights: [
           '全ルートをプリレンダリングしているため、ページはプレーンなHTMLとして読み込まれ、検索エンジンにも完全にインデックスされる',
           'ページごとにタイトル、description、canonical URL、hreflangリンク、構造化データを設定。サイトマップはビルドのたびに生成',
