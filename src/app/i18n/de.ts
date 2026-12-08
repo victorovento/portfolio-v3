@@ -186,6 +186,10 @@ export const de: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless-Architektur', 'Microservices', 'REST-APIs', 'Stripe-Integration / Webhooks'],
       },
       {
+        category: 'KI',
+        skills: ['Prompt Engineering', 'KI-Coding-Assistenten', 'Integration von LLM-APIs', 'Strukturierte Ausgaben und Function Calling', 'KI-Agenten und MCP', 'LLM-Evaluierung', 'Google Vertex AI / Gemini', 'KI-gestützte Lokalisierung'],
+      },
+      {
         category: 'Datenbanken & DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

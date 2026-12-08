@@ -190,6 +190,10 @@ export const id: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Arsitektur serverless', 'Microservice', 'RESTful API', 'Integrasi Stripe / webhook'],
       },
       {
+        category: 'AI',
+        skills: ['Prompt engineering', 'Asisten coding AI', 'Integrasi API LLM', 'Output terstruktur dan function calling', 'Agen AI dan MCP', 'Evaluasi LLM', 'Google Vertex AI / Gemini', 'Lokalisasi berbantuan AI'],
+      },
+      {
         category: 'Basis Data & DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

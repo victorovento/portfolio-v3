@@ -186,6 +186,10 @@ export const th: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'สถาปัตยกรรมแบบ serverless', 'ไมโครเซอร์วิส', 'RESTful API', 'การเชื่อมต่อ Stripe / webhook'],
       },
       {
+        category: 'AI',
+        skills: ['Prompt engineering', 'ผู้ช่วยเขียนโค้ด AI', 'การเชื่อมต่อ LLM API', 'Structured output และ function calling', 'AI agent และ MCP', 'การประเมิน LLM', 'Google Vertex AI / Gemini', 'การแปลและปรับภาษาด้วย AI'],
+      },
+      {
         category: 'ฐานข้อมูลและ DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

@@ -186,6 +186,10 @@ export const no: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverløs arkitektur', 'Mikrotjenester', 'REST-API-er', 'Stripe-integrasjon / webhooks'],
       },
       {
+        category: 'KI',
+        skills: ['Prompt engineering', 'KI-kodeassistenter', 'Integrasjon av LLM-API-er', 'Strukturert output og function calling', 'KI-agenter og MCP', 'Evaluering av LLM-er', 'Google Vertex AI / Gemini', 'KI-assistert lokalisering'],
+      },
+      {
         category: 'Database og DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

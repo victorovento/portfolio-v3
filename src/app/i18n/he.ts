@@ -190,6 +190,10 @@ export const he: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'ארכיטקטורת serverless', 'מיקרו־שירותים', 'ממשקי RESTful API', 'אינטגרציה עם Stripe / Webhooks'],
       },
       {
+        category: 'בינה מלאכותית',
+        skills: ['הנדסת פרומפטים', 'עוזרי קוד מבוססי AI', 'אינטגרציה עם ממשקי API של LLM', 'פלט מובנה ו־function calling', 'סוכני AI ו־MCP', 'הערכת מודלי LLM', 'Google Vertex AI / Gemini', 'לוקליזציה בעזרת AI'],
+      },
+      {
         category: 'מסדי נתונים ו־DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

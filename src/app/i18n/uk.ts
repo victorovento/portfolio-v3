@@ -189,6 +189,10 @@ export const uk: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless-архітектура', 'Мікросервіси', 'REST API', 'Інтеграція Stripe / вебхуки'],
       },
       {
+        category: 'ШІ',
+        skills: ['Промпт-інжиніринг', 'ШІ-асистенти для розробки', 'Інтеграція API LLM', 'Структурований вивід і function calling', 'ШІ-агенти та MCP', 'Оцінювання LLM', 'Google Vertex AI / Gemini', 'Локалізація за допомогою ШІ'],
+      },
+      {
         category: 'Бази даних і DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

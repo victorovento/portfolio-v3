@@ -186,6 +186,10 @@ export const zhHant: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', '無伺服器架構', '微服務', 'RESTful API', 'Stripe 串接 / Webhook'],
       },
       {
+        category: 'AI',
+        skills: ['提示工程', 'AI 程式設計助理', 'LLM API 串接', '結構化輸出與函式呼叫', 'AI 代理與 MCP', 'LLM 評測', 'Google Vertex AI / Gemini', 'AI 輔助在地化'],
+      },
+      {
         category: '資料庫與 DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

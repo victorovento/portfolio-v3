@@ -187,6 +187,10 @@ export const bn: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'সার্ভারলেস আর্কিটেকচার', 'মাইক্রোসার্ভিস', 'RESTful API', 'Stripe ইন্টিগ্রেশন / Webhooks'],
       },
       {
+        category: 'এআই',
+        skills: ['প্রম্পট ইঞ্জিনিয়ারিং', 'এআই কোডিং অ্যাসিস্ট্যান্ট', 'LLM API ইন্টিগ্রেশন', 'স্ট্রাকচার্ড আউটপুট ও function calling', 'এআই এজেন্ট ও MCP', 'LLM মূল্যায়ন', 'Google Vertex AI / Gemini', 'এআই-সহায়িত লোকালাইজেশন'],
+      },
+      {
         category: 'ডেটাবেস ও DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

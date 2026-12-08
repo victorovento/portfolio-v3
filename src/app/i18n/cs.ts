@@ -191,6 +191,10 @@ export const cs: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless architektura', 'Mikroslužby', 'REST API', 'Integrace Stripe / webhooky'],
       },
       {
+        category: 'AI',
+        skills: ['Prompt engineering', 'AI asistenti pro programování', 'Integrace LLM API', 'Strukturovaný výstup a function calling', 'AI agenti a MCP', 'Evaluace LLM', 'Google Vertex AI / Gemini', 'Lokalizace s pomocí AI'],
+      },
+      {
         category: 'Databáze a DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

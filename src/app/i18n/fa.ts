@@ -191,6 +191,10 @@ export const fa: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'معماری serverless', 'میکروسرویس‌ها', 'APIهای RESTful', 'یکپارچه‌سازی Stripe / وب‌هوک‌ها'],
       },
       {
+        category: 'هوش مصنوعی',
+        skills: ['مهندسی پرامپت', 'دستیارهای کدنویسی هوش مصنوعی', 'یکپارچه‌سازی APIهای LLM', 'خروجی ساخت‌یافته و function calling', 'ایجنت‌های هوش مصنوعی و MCP', 'ارزیابی LLMها', 'Google Vertex AI / Gemini', 'بومی‌سازی با کمک هوش مصنوعی'],
+      },
+      {
         category: 'پایگاه داده و DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

@@ -186,6 +186,10 @@ export const fi: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless-arkkitehtuuri', 'Mikropalvelut', 'REST-rajapinnat', 'Stripe-integraatio / webhookit'],
       },
       {
+        category: 'Tekoäly',
+        skills: ['Kehotesuunnittelu (prompt engineering)', 'Tekoälyavusteiset koodaustyökalut', 'LLM-rajapintojen integrointi', 'Rakenteinen tuloste ja function calling', 'Tekoälyagentit ja MCP', 'LLM-arviointi', 'Google Vertex AI / Gemini', 'Tekoälyavusteinen lokalisointi'],
+      },
+      {
         category: 'Tietokannat ja DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

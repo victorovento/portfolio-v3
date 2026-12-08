@@ -202,6 +202,10 @@ export const ar: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'البنية دون خوادم (serverless)', 'الخدمات المصغّرة (microservices)', 'واجهات RESTful API', 'تكامل Stripe / Webhooks'],
       },
       {
+        category: 'الذكاء الاصطناعي',
+        skills: ['هندسة الأوامر (Prompt engineering)', 'مساعدو البرمجة بالذكاء الاصطناعي', 'دمج واجهات LLM البرمجية', 'المخرجات المنظَّمة واستدعاء الدوال', 'وكلاء الذكاء الاصطناعي وMCP', 'تقييم نماذج LLM', 'Google Vertex AI / Gemini', 'التوطين بمساعدة الذكاء الاصطناعي'],
+      },
+      {
         category: 'قواعد البيانات وDevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

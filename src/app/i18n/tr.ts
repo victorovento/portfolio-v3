@@ -202,6 +202,10 @@ export const tr: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless mimari', 'Mikroservisler', "RESTful API'ler", "Stripe entegrasyonu / Webhook'lar"],
       },
       {
+        category: 'Yapay zekâ',
+        skills: ['Prompt mühendisliği', 'Yapay zekâ kodlama asistanları', 'LLM API entegrasyonu', 'Yapılandırılmış çıktı ve function calling', 'Yapay zekâ ajanları ve MCP', 'LLM değerlendirme', 'Google Vertex AI / Gemini', 'Yapay zekâ destekli yerelleştirme'],
+      },
+      {
         category: 'Veritabanı ve DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

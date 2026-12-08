@@ -186,6 +186,10 @@ export const ja: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'サーバーレスアーキテクチャ', 'マイクロサービス', 'RESTful API', 'Stripe連携 / Webhook'],
       },
       {
+        category: 'AI',
+        skills: ['プロンプトエンジニアリング', 'AIコーディングアシスタント', 'LLM APIの組み込み', '構造化出力・Function Calling', 'AIエージェント・MCP', 'LLMの評価', 'Google Vertex AI / Gemini', 'AIを活用したローカライズ'],
+      },
+      {
         category: 'データベース・DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

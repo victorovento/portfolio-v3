@@ -12,7 +12,7 @@ export const en: Content = {
       projects:
         'Projects by Victor Vento: MyPetLogger, a native iOS and Android pet health app; Angular SSR web apps; a 15-language static site; and desktop tools in C#, Java and C++.',
       skills:
-        "Victor Vento's tech stack: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless microservices, NoSQL, SQL, Docker and GitHub Actions.",
+        "Victor Vento's tech stack: Angular, TypeScript, Node.js, Google Cloud, Swift, Kotlin, LLM APIs, AI agents, prompt engineering, NoSQL, Docker and GitHub Actions.",
       travel: 'Every place Victor Vento has been: 41 US states plus DC, Mexico, Canada, Central America and the Caribbean.',
       links: 'Websites Victor Vento recommends: personal sites, communities and tools.',
       contact: 'Get in touch with Victor Vento, software developer in Melbourne, FL: email, GitHub, LinkedIn and more.',
@@ -184,6 +184,10 @@ export const en: Content = {
       {
         category: 'Backend & Cloud',
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless Architecture', 'Microservices', 'RESTful APIs', 'Stripe Integration / Webhooks'],
+      },
+      {
+        category: 'AI',
+        skills: ['Prompt engineering', 'AI coding assistants', 'LLM API integration', 'Structured output and function calling', 'AI agents and MCP', 'LLM evals', 'Google Vertex AI / Gemini', 'AI-assisted localization'],
       },
       {
         category: 'Database & DevOps',

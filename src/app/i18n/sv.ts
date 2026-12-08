@@ -186,6 +186,10 @@ export const sv: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless-arkitektur', 'Mikrotjänster', 'REST-API:er', 'Stripe-integration / webhooks'],
       },
       {
+        category: 'AI',
+        skills: ['Prompt engineering', 'AI-kodassistenter', 'Integration av LLM-API:er', 'Strukturerad output och function calling', 'AI-agenter och MCP', 'Utvärdering av LLM:er', 'Google Vertex AI / Gemini', 'AI-stödd lokalisering'],
+      },
+      {
         category: 'Databaser och DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

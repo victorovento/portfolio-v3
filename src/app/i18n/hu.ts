@@ -186,6 +186,10 @@ export const hu: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless architektúra', 'Mikroszolgáltatások', 'REST API-k', 'Stripe-integráció / webhookok'],
       },
       {
+        category: 'MI',
+        skills: ['Promptmérnökség (prompt engineering)', 'MI-alapú kódolási asszisztensek', 'LLM API-k integrálása', 'Strukturált kimenet és function calling', 'MI-ágensek és MCP', 'LLM-kiértékelés', 'Google Vertex AI / Gemini', 'MI-támogatott lokalizáció'],
+      },
+      {
         category: 'Adatbázisok és DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

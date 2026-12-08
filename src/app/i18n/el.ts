@@ -186,6 +186,10 @@ export const el: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Serverless αρχιτεκτονική', 'Microservices', 'RESTful APIs', 'Ενσωμάτωση Stripe / webhooks'],
       },
       {
+        category: 'Τεχνητή νοημοσύνη',
+        skills: ['Prompt engineering', 'Βοηθοί προγραμματισμού με AI', 'Ενσωμάτωση API μεγάλων γλωσσικών μοντέλων (LLM)', 'Δομημένη έξοδος και function calling', 'AI agents και MCP', 'Αξιολόγηση LLM', 'Google Vertex AI / Gemini', 'Τοπικοποίηση με τη βοήθεια AI'],
+      },
+      {
         category: 'Βάσεις δεδομένων και DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

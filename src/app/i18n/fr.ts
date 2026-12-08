@@ -190,6 +190,10 @@ export const fr: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Architecture serverless', 'Microservices', 'API REST', 'Intégration Stripe / webhooks'],
       },
       {
+        category: 'IA',
+        skills: ['Prompt engineering', 'Assistants de code IA', 'Intégration d’API de LLM', 'Sortie structurée et function calling', 'Agents IA et MCP', 'Évaluation de LLM', 'Google Vertex AI / Gemini', 'Localisation assistée par IA'],
+      },
+      {
         category: 'Bases de données et DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

@@ -187,6 +187,10 @@ export const zh: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', '无服务器架构', '微服务', 'RESTful API', 'Stripe 集成 / Webhook'],
       },
       {
+        category: '人工智能',
+        skills: ['提示词工程', 'AI 编程助手', 'LLM API 集成', '结构化输出与函数调用', 'AI 智能体与 MCP', 'LLM 评测', 'Google Vertex AI / Gemini', 'AI 辅助本地化'],
+      },
+      {
         category: '数据库与 DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

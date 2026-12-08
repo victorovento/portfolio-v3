@@ -186,6 +186,10 @@ export const ko: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', '서버리스 아키텍처', '마이크로서비스', 'RESTful API', 'Stripe 연동 / 웹훅'],
       },
       {
+        category: 'AI',
+        skills: ['프롬프트 엔지니어링', 'AI 코딩 어시스턴트', 'LLM API 연동', '구조화된 출력과 함수 호출', 'AI 에이전트와 MCP', 'LLM 평가', 'Google Vertex AI / Gemini', 'AI 활용 현지화'],
+      },
+      {
         category: '데이터베이스 및 DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

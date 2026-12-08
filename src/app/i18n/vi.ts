@@ -190,6 +190,10 @@ export const vi: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Kiến trúc serverless', 'Microservice', 'RESTful API', 'Tích hợp Stripe / webhook'],
       },
       {
+        category: 'AI',
+        skills: ['Prompt engineering', 'Trợ lý lập trình AI', 'Tích hợp API LLM', 'Đầu ra có cấu trúc và function calling', 'AI agent và MCP', 'Đánh giá LLM', 'Google Vertex AI / Gemini', 'Bản địa hóa với sự hỗ trợ của AI'],
+      },
+      {
         category: 'Cơ sở dữ liệu & DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

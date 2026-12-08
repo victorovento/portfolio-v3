@@ -187,6 +187,10 @@ export const ur: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'سرورلیس آرکیٹیکچر', 'مائیکرو سروسز', 'RESTful APIs', 'Stripe انٹیگریشن / Webhooks'],
       },
       {
+        category: 'مصنوعی ذہانت',
+        skills: ['پرامپٹ انجینئرنگ', 'AI کوڈنگ اسسٹنٹس', 'LLM APIs کا انضمام', 'اسٹرکچرڈ آؤٹ پٹ اور function calling', 'AI ایجنٹس اور MCP', 'LLM کی جانچ (evals)', 'Google Vertex AI / Gemini', 'AI کی مدد سے لوکلائزیشن'],
+      },
+      {
         category: 'ڈیٹا بیس اور DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },

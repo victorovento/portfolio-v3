@@ -196,6 +196,10 @@ export const ro: Content = {
         skills: ['Node.js', 'Google Cloud Platform (GCP)', 'Arhitectură serverless', 'Microservicii', 'API-uri RESTful', 'Integrare Stripe / webhook-uri'],
       },
       {
+        category: 'IA',
+        skills: ['Prompt engineering', 'Asistenți de programare cu IA', 'Integrarea API-urilor LLM', 'Output structurat și function calling', 'Agenți IA și MCP', 'Evaluarea LLM-urilor', 'Google Vertex AI / Gemini', 'Localizare asistată de IA'],
+      },
+      {
         category: 'Baze de date și DevOps',
         skills: ['NoSQL (MongoDB / Firestore)', 'SQL', 'GitHub Actions', 'Azure Pipelines', 'Git / GitHub', 'YAML', 'Docker', 'Linux'],
       },
