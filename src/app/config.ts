@@ -252,7 +252,7 @@ export const coolLinks: CoolLink[] = [
 ];
 
 // ─── Socials (contact page) ───────────────────────────────────────────────────
-// Entries without a `url` (Discord) are shown as plain text.
+// Entries without a `url` are shown as plain text.
 export interface Social {
   name: string;
   handle: string;
