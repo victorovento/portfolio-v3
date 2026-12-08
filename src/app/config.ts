@@ -4,11 +4,14 @@ export const personal = {
   role: 'Software Developer',
   email: 'contact@victorvento.net',
   location: 'Melbourne, FL',
-  availability: 'Full-time / Freelance',
+  availability: 'Full-time and freelance roles',
+  // Factual, keyword-rich bio: name, role, location, stack and employers in the
+  // first lines, for search engines and recruiters skimming the page.
   bio: [
-    "Hi! I'm Victor, a passionate Software Developer with a love for building clean, efficient, and user-friendly applications. I thrive on turning complex problems into elegant solutions.",
-    "I enjoy working across the full stack — from crafting responsive front-end interfaces to designing robust back-end services. I'm always seeking to learn new technologies and sharpen my craft.",
-    "When I'm not coding, you'll find me exploring new ideas, contributing to open-source projects, or enjoying a good coffee.",
+    "I'm Victor Vento, a software developer in Melbourne, Florida. I build web applications with Angular, TypeScript and Node.js and run them on Google Cloud. I've been writing software professionally since 2022.",
+    'Since January 2024 I have worked at WELS Systems Foundation, building the PreK.Club platform: serverless microservices on Google Cloud, server-rendered Angular apps tuned for SEO and Core Web Vitals, Stripe payment flows, and CI/CD pipelines with GitHub Actions and Azure Pipelines.',
+    "I'm also co-founder and lead developer of MyPetLogger, a private, offline-first pet health app for iOS and Android. Before that I worked as a freelance full-stack developer, and as an intern at ETECSA, Cuba's telecommunications company, where I built a repair management system with Node.js and MongoDB.",
+    "I'm open to full-time and freelance roles. Email is the fastest way to reach me.",
   ],
   github: 'https://github.com/victorovento',
   linkedin: 'https://www.linkedin.com/in/vvento',
@@ -77,6 +80,10 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    category: 'Mobile',
+    skills: ['Swift', 'SwiftUI', 'Kotlin', 'Jetpack Compose', 'iOS', 'Android', 'Offline-first apps'],
+  },
+  {
     category: 'Backend & Cloud',
     skills: [
       'Node.js',
@@ -121,13 +128,31 @@ export interface Project {
   highlights?: string[];
   tech: string[];
   url?: string;
+  /** Text for the `url` link; defaults to "Website". */
+  urlLabel?: string;
   repo?: string;
   year?: string;
   status: 'live' | 'wip' | 'archived';
 }
 
-// Strongest first. Everything here is a public repo on github.com/victorovento.
+// Strongest first. All but MyPetLogger are public repos on github.com/victorovento.
 export const projects: Project[] = [
+  {
+    name: 'MyPetLogger',
+    description:
+      'A private, offline-first pet health journal for iOS and Android, published by LC&V Systems LLC, where I am co-founder and lead developer. One timeline per pet for vet visits, vaccinations, medications, weight, walks, feeding and documents, all stored on the device with no accounts and no tracking.',
+    highlights: [
+      'Native apps: Swift and SwiftUI on iOS, Kotlin and Jetpack Compose on Android',
+      'Offline-first design: every record lives on the device, with no sign-up and no analytics',
+      'Covers medical records, medication reminders, weight charts, GPS-tracked walks, care schedules and documents',
+      'Released on the App Store in April 2026',
+    ],
+    tech: ['Swift', 'SwiftUI', 'Kotlin', 'Jetpack Compose', 'iOS', 'Android'],
+    url: 'https://apps.apple.com/us/app/mypetlogger/id6762658663',
+    urlLabel: 'App Store',
+    year: '2026',
+    status: 'live',
+  },
   {
     name: 'victorvento.net',
     description:
@@ -167,6 +192,7 @@ export const projects: Project[] = [
       'Deployed to Netlify with custom security headers and redirects',
     ],
     tech: ['HTML', 'CSS', 'JavaScript', 'Python', 'i18n', 'Netlify'],
+    url: 'https://mypetlogger.com',
     repo: 'https://github.com/victorovento/mypetlogger-website',
     year: '2026',
     status: 'live',

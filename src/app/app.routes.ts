@@ -24,7 +24,7 @@ export const routes: Routes = [
     title: t('Projects'),
     data: seo({
       description:
-        'Open-source projects by Victor Vento: Angular SSR web apps, a 15-language static site with a custom Python generator, and desktop tools in C#, Java and C++.',
+        'Projects by Victor Vento: MyPetLogger, a native iOS and Android pet health app; Angular SSR web apps; a 15-language static site; and desktop tools in C#, Java and C++.',
     }),
     loadComponent: () => import('./pages/projects.page').then((m) => m.ProjectsPage),
   },

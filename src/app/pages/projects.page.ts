@@ -7,7 +7,7 @@ import { personal, projects } from '../config';
     <h1>Projects</h1>
     <p>
       From production websites to the university projects where it all started.
-      All of them are open source on <a [href]="github">GitHub</a>.
+      Everything except MyPetLogger is open source on <a [href]="github">GitHub</a>.
     </p>
 
     @for (p of projects; track p.name) {
@@ -24,7 +24,7 @@ import { personal, projects } from '../config';
         </ul>
       }
       <p>
-        @if (p.url) { <a [href]="p.url">Website</a> }
+        @if (p.url) { <a [href]="p.url">{{ p.urlLabel ?? 'Website' }}</a> }
         @if (p.url && p.repo) { · }
         @if (p.repo) { <a [href]="p.repo">Source</a> }
       </p>
