@@ -1,4 +1,5 @@
 import { Component, signal } from '@angular/core';
+import { snapshot } from '../services/snapshot';
 import { PixelComponent } from '../pixel/pixel.component';
 import { SpriteName } from '../pixel/sprites';
 
@@ -335,17 +336,10 @@ const SPRITE: Record<Grade, SpriteName> = {
   `],
 })
 export class PsnStatsComponent {
-  readonly data = signal<PsnData | null>(null);
+  readonly data = snapshot<PsnData>('assets/psn.json');
   readonly grades: Grade[] = ['platinum', 'gold', 'silver', 'bronze'];
   readonly sprite = SPRITE;
 
-  constructor() {
-    fetch('assets/psn.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => this.data.set(d))
-      // No snapshot yet: the box simply doesn't render.
-      .catch(() => {});
-  }
 
   earnedCount(c: Counts) {
     return c.platinum + c.gold + c.silver + c.bronze;

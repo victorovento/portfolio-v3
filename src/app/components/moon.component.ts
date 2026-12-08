@@ -20,8 +20,8 @@ const CRATERS = new Set(['5,5', '6,5', '10,4', '9,9', '10,9', '5,10', '11,11', '
       <div class="box-title">tonight's moon</div>
       <div class="box-body moon">
         <svg [attr.viewBox]="'0 0 ' + size + ' ' + size" width="64" height="64" shape-rendering="crispEdges" role="img" [attr.aria-label]="name()">
-          @for (p of pixels(); track $index) {
-            <rect [attr.x]="p.x" [attr.y]="p.y" width="1" height="1" [attr.fill]="p.fill" />
+          @for (p of paths(); track p.fill) {
+            <path [attr.d]="p.d" [attr.fill]="p.fill" />
           }
         </svg>
         <div class="info">
@@ -88,5 +88,12 @@ export class MoonComponent {
       }
     }
     return out;
+  });
+
+  /** One path per color keeps the SVG small (one command per pixel). */
+  readonly paths = computed(() => {
+    const byColor = new Map<string, string>();
+    for (const { x, y, fill } of this.pixels()) byColor.set(fill, (byColor.get(fill) ?? '') + `M${x} ${y}h1v1h-1z`);
+    return [...byColor].map(([fill, d]) => ({ fill, d }));
   });
 }

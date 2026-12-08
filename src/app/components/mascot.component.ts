@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject, signal } from '@angular/core';
+import { afterNextRender, Component, DestroyRef, inject, signal } from '@angular/core';
 import { PixelComponent } from '../pixel/pixel.component';
 
 const LINES = [
@@ -74,11 +74,14 @@ export class MascotComponent {
   private lineTimer?: ReturnType<typeof setTimeout>;
 
   constructor() {
-    const blinker = setInterval(() => {
-      this.blink.set(true);
-      setTimeout(() => this.blink.set(false), 150);
-    }, 3500);
-    inject(DestroyRef).onDestroy(() => clearInterval(blinker));
+    const destroyRef = inject(DestroyRef);
+    afterNextRender(() => {
+      const blinker = setInterval(() => {
+        this.blink.set(true);
+        setTimeout(() => this.blink.set(false), 150);
+      }, 3500);
+      destroyRef.onDestroy(() => clearInterval(blinker));
+    });
   }
 
   pet() {

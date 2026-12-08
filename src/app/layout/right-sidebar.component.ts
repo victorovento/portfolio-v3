@@ -1,4 +1,4 @@
-import { Component, computed, DestroyRef, inject, signal } from '@angular/core';
+import { afterNextRender, Component, computed, DestroyRef, inject, signal } from '@angular/core';
 import { TweetsComponent } from '../components/tweets.component';
 import { MoonComponent } from '../components/moon.component';
 import { FortuneComponent } from '../components/fortune.component';
@@ -144,7 +144,10 @@ export class RightSidebarComponent {
   readonly time = signal(this.formatter.format(new Date()));
 
   constructor() {
-    const t = setInterval(() => this.time.set(this.formatter.format(new Date())), 1000);
-    inject(DestroyRef).onDestroy(() => clearInterval(t));
+    const destroyRef = inject(DestroyRef);
+    afterNextRender(() => {
+      const t = setInterval(() => this.time.set(this.formatter.format(new Date())), 1000);
+      destroyRef.onDestroy(() => clearInterval(t));
+    });
   }
 }

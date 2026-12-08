@@ -1,4 +1,5 @@
 import { Component, computed, signal } from '@angular/core';
+import { snapshot } from '../services/snapshot';
 
 type Range = 'short_term' | 'medium_term' | 'long_term';
 
@@ -269,25 +270,16 @@ interface SpotifyData {
   `],
 })
 export class SpotifyStatsComponent {
-  readonly data = signal<SpotifyData | null>(null);
+  // Open on the shortest range with both lists filled, else any with data.
+  readonly data = snapshot<SpotifyData>('assets/spotify.json', (d) => {
+    const first =
+      this.ranges.find((r) => d?.top[r].artists.length && d?.top[r].tracks.length) ??
+      this.ranges.find((r) => d?.top[r].artists.length || d?.top[r].tracks.length);
+    if (first) this.range.set(first);
+  });
   readonly ranges: Range[] = ['short_term', 'medium_term', 'long_term'];
   readonly range = signal<Range>('short_term');
   readonly top = computed(() => this.data()?.top[this.range()]);
-
-  constructor() {
-    fetch('assets/spotify.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d: SpotifyData | null) => {
-        this.data.set(d);
-        // Open on the shortest range with both lists filled, else any with data.
-        const first =
-          this.ranges.find((r) => d?.top[r].artists.length && d?.top[r].tracks.length) ??
-          this.ranges.find((r) => d?.top[r].artists.length || d?.top[r].tracks.length);
-        if (first) this.range.set(first);
-      })
-      // No snapshot yet: the box simply doesn't render.
-      .catch(() => {});
-  }
 
   hideBroken(e: Event) {
     (e.target as HTMLImageElement).style.visibility = 'hidden';

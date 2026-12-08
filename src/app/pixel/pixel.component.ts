@@ -1,13 +1,10 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { palette, sprites, SpriteName } from './sprites';
 
-interface Px {
-  x: number;
-  y: number;
-  fill: string;
-}
-
-/** Renders a sprite from sprites.ts as a crisp inline SVG. */
+/**
+ * Renders a sprite from sprites.ts as a crisp inline SVG: one <path> per
+ * color, with each horizontal run of same-colored pixels as one rectangle.
+ */
 @Component({
   selector: 'app-pixel',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -19,8 +16,8 @@ interface Px {
       shape-rendering="crispEdges"
       aria-hidden="true"
     >
-      @for (p of pixels(); track $index) {
-        <rect [attr.x]="p.x" [attr.y]="p.y" width="1" height="1" [attr.fill]="p.fill" />
+      @for (p of paths(); track p.fill) {
+        <path [attr.d]="p.d" [attr.fill]="p.fill" />
       }
     </svg>
   `,
@@ -37,14 +34,17 @@ export class PixelComponent {
     h: this.rows().length,
   }));
 
-  readonly pixels = computed<Px[]>(() => {
-    const out: Px[] = [];
+  readonly paths = computed(() => {
+    const byColor = new Map<string, string>();
     this.rows().forEach((row, y) => {
-      [...row].forEach((ch, x) => {
-        const fill = palette[ch];
-        if (fill) out.push({ x, y, fill });
-      });
+      for (let x = 0; x < row.length; ) {
+        const fill = palette[row[x]];
+        let end = x + 1;
+        while (end < row.length && row[end] === row[x]) end++;
+        if (fill) byColor.set(fill, (byColor.get(fill) ?? '') + `M${x} ${y}h${end - x}v1H${x}z`);
+        x = end;
+      }
     });
-    return out;
+    return [...byColor].map(([fill, d]) => ({ fill, d }));
   });
 }

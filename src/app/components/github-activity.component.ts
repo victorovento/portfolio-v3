@@ -1,4 +1,5 @@
 import { Component, computed, signal } from '@angular/core';
+import { snapshot } from '../services/snapshot';
 
 interface Day {
   date: string;
@@ -136,7 +137,7 @@ const WEEKS = 24;
   `],
 })
 export class GithubActivityComponent {
-  readonly data = signal<GithubData | null>(null);
+  readonly data = snapshot<GithubData>('assets/github.json');
 
   /** Last WEEKS weeks as Sunday-first columns, like GitHub's own graph. */
   readonly weeks = computed(() => {
@@ -150,12 +151,6 @@ export class GithubActivityComponent {
     return cols.slice(-WEEKS);
   });
 
-  constructor() {
-    fetch('assets/github.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => this.data.set(d))
-      .catch(() => {});
-  }
 
   label(d: Day) {
     const when = new Date(d.date + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });

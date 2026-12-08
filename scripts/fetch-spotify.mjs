@@ -54,7 +54,8 @@ async function fetchSpotify() {
   const [me, recent, playlists, ...tops] = await Promise.all([
     api('me'),
     api('me/player/recently-played?limit=6'),
-    api('me/playlists?limit=50'),
+    // Optional: Spotify sometimes refuses this for development-mode apps.
+    api('me/playlists?limit=50').catch(() => ({ items: [] })),
     ...Object.keys(RANGES).flatMap((r) => [api(`me/top/artists?time_range=${r}&limit=5`), api(`me/top/tracks?time_range=${r}&limit=5`)]),
   ]);
 

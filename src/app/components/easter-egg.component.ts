@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject, signal } from '@angular/core';
+import { afterNextRender, Component, DestroyRef, inject, signal } from '@angular/core';
 import { PixelComponent } from '../pixel/pixel.component';
 import { SpriteName } from '../pixel/sprites';
 
@@ -85,8 +85,11 @@ export class EasterEggComponent {
         this.trigger();
       }
     };
-    addEventListener('keydown', onKey);
-    inject(DestroyRef).onDestroy(() => removeEventListener('keydown', onKey));
+    const destroyRef = inject(DestroyRef);
+    afterNextRender(() => {
+      addEventListener('keydown', onKey);
+      destroyRef.onDestroy(() => removeEventListener('keydown', onKey));
+    });
   }
 
   trigger() {

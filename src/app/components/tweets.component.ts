@@ -1,4 +1,5 @@
 import { Component, signal } from '@angular/core';
+import { snapshot } from '../services/snapshot';
 
 interface Part {
   type: 'text' | 'link';
@@ -148,16 +149,10 @@ const HANDLE = 'victorovento';
   `],
 })
 export class TweetsComponent {
-  readonly data = signal<TweetsData | null>(null);
+  readonly data = snapshot<TweetsData>('assets/tweets.json');
   readonly handle = HANDLE;
   readonly profileUrl = `https://x.com/${HANDLE}`;
 
-  constructor() {
-    fetch('assets/tweets.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => this.data.set(d))
-      .catch(() => {});
-  }
 
   date(iso: string) {
     return new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });

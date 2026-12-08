@@ -1,4 +1,5 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed } from '@angular/core';
+import { snapshot } from '../services/snapshot';
 import { site } from '../config';
 
 const DAY = 864e5;
@@ -78,14 +79,10 @@ const STAMPS = [
 export class SiteStatsComponent {
   readonly site = site;
   readonly stamps = STAMPS;
-  readonly builtAt = signal<string | null>(null);
+  private readonly build = snapshot<{ builtAt: string }>('assets/build.json');
+  readonly builtAt = computed(() => this.build()?.builtAt ?? null);
   readonly age = computed(() => daysSince(site.onlineSince));
   readonly bugFree = computed(() => String(daysSince(site.lastBug)).padStart(3, '0'));
 
-  constructor() {
-    fetch('assets/build.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => this.builtAt.set(d?.builtAt ?? null))
-      .catch(() => {});
-  }
+
 }

@@ -1,6 +1,7 @@
 import { afterNextRender, Component, computed, effect, ElementRef, signal, viewChild } from '@angular/core';
 import { travel } from '../config';
 import { PixelComponent } from '../pixel/pixel.component';
+import { snapshot } from '../services/snapshot';
 
 // Shape of public/assets/travel-map.json, written by scripts/build-travel-map.mjs.
 interface MapRegion {
@@ -223,7 +224,7 @@ export class TravelPage {
   readonly usSorted = [...travel.usStates].sort();
 
   private readonly canvas = viewChild.required<ElementRef<HTMLCanvasElement>>('canvas');
-  readonly map = signal<MapData | null>(null);
+  readonly map = snapshot<MapData>('assets/travel-map.json');
   readonly hover = signal<{ index: number; region: MapRegion; visited: boolean; cities: string | null; x: number; y: number; flip: boolean } | null>(null);
 
   private readonly visited = new Set<string>([
@@ -261,11 +262,6 @@ export class TravelPage {
   });
 
   constructor() {
-    fetch('assets/travel-map.json')
-      .then((r) => r.json())
-      .then((d: MapData) => this.map.set(d))
-      .catch(() => {});
-
     // Redraw whenever the data arrives or the hovered region changes.
     let ready = false;
     afterNextRender(() => {

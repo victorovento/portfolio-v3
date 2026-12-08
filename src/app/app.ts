@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { afterNextRender, Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { personal } from './config';
 import { LeftSidebarComponent } from './layout/left-sidebar.component';
@@ -26,6 +26,10 @@ export class App {
   ];
 
   constructor() {
+    afterNextRender(() => this.greet());
+  }
+
+  private greet() {
     console.log(
       '%c hey there, fellow dev! 👾 %c\nPoking around the source? Say hi: ' + personal.email + '\n(psst: ↑ ↑ ↓ ↓ ← → ← → B A)',
       'background:#e53935;color:#fff;font:bold 14px monospace;padding:4px',

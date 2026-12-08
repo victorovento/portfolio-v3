@@ -46,12 +46,14 @@ import { SpotifyStatsComponent } from '../components/spotify-stats.component';
       <div class="box-title">quick facts</div>
       <div class="box-body">
         <table class="facts">
+          <tbody>
           <tr><th>name</th><td>{{ personal.name }}</td></tr>
           <tr><th>job</th><td>{{ personal.role }}</td></tr>
           <tr><th>based in</th><td>{{ personal.location }}</td></tr>
           <tr><th>available for</th><td>{{ personal.availability }}</td></tr>
           <tr><th>email</th><td><a [href]="'mailto:' + personal.email">{{ personal.email }}</a></td></tr>
           <tr><th>fuel</th><td>coffee <app-pixel name="coffee" [scale]="1" /></td></tr>
+          </tbody>
         </table>
       </div>
     </article>

@@ -6,12 +6,23 @@
   <title>Victor Vento | Software Developer</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Title, description, canonical, og:* and twitter:* are set per page by
+       SeoTitleStrategy (src/app/seo.ts); these are the defaults. -->
   <meta name="description"
-    content="Victor Vento — Software Developer. Building clean and efficient digital experiences.">
+    content="Victor Vento is a software developer in Melbourne, FL building fast Angular, TypeScript and Node.js apps on Google Cloud. Projects, experience and a retro personal homepage.">
+  <meta name="author" content="Victor Vento">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://victorvento.net/">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+  <!-- Old links used hash routing (/#/projects): send them to the real URL. -->
+  <script>
+    if (location.hash.indexOf('#/') === 0) location.replace(location.hash.slice(1) || '/');
+  </script>
 
   <!-- Browser UI color (Safari 15+, Chrome on Android) -->
   <meta name="theme-color" content="#050505">
@@ -20,22 +31,65 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
 
-  <!-- Open Graph — WhatsApp / iMessage / Slack link previews -->
+  <!-- Open Graph — WhatsApp / iMessage / Slack / LinkedIn link previews -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://victorvento.net">
+  <meta property="og:site_name" content="Victor Vento">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://victorvento.net/">
   <meta property="og:title" content="Victor Vento | Software Developer">
   <meta property="og:description"
-    content="Victor Vento — Software Developer. Building clean and efficient digital experiences.">
+    content="Victor Vento is a software developer in Melbourne, FL building fast Angular, TypeScript and Node.js apps on Google Cloud. Projects, experience and a retro personal homepage.">
   <meta property="og:image" content="https://victorvento.net/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Victor Vento's retro personal homepage">
 
-  <!-- Twitter Card (also picked up by iMessage on newer iOS) -->
+  <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@victorovento">
+  <meta name="twitter:creator" content="@victorovento">
   <meta name="twitter:title" content="Victor Vento | Software Developer">
   <meta name="twitter:description"
-    content="Victor Vento — Software Developer. Building clean and efficient digital experiences.">
+    content="Victor Vento is a software developer in Melbourne, FL building fast Angular, TypeScript and Node.js apps on Google Cloud. Projects, experience and a retro personal homepage.">
   <meta name="twitter:image" content="https://victorvento.net/assets/og-image.png">
+
+  <!-- Structured data: tells search engines who this site is about. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://victorvento.net/#person",
+        "name": "Victor Vento",
+        "url": "https://victorvento.net/",
+        "image": "https://victorvento.net/assets/photo.jpg",
+        "jobTitle": "Software Developer",
+        "email": "mailto:contact@victorvento.net",
+        "worksFor": { "@type": "Organization", "name": "WELS Systems Foundation" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "FL", "addressCountry": "US" },
+        "knowsAbout": ["Angular", "TypeScript", "JavaScript", "Node.js", "Google Cloud Platform", "Serverless", "Microservices", "Server-Side Rendering", "Firestore", "MongoDB", "Stripe", "GitHub Actions", "CI/CD"],
+        "sameAs": [
+          "https://github.com/victorovento",
+          "https://www.linkedin.com/in/vvento",
+          "https://www.instagram.com/victorovento",
+          "https://x.com/victorovento",
+          "https://www.facebook.com/profile.php?id=61579601784245",
+          "https://www.reddit.com/user/Impossible_Duty_3509/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://victorvento.net/#website",
+        "url": "https://victorvento.net/",
+        "name": "Victor Vento",
+        "author": { "@id": "https://victorvento.net/#person" },
+        "inLanguage": "en-US"
+      }
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Press+Start+2P&display=swap"

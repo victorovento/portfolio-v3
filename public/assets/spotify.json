@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-09-24T13:09:51.095Z",
+  "fetchedAt": "2026-09-24T14:36:57.128Z",
   "profile": {
     "name": "Victor",
     "image": "https://i.scdn.co/image/ab6775700000ee85b4d7ded8fe258ad11f112014",
@@ -10,7 +10,38 @@
     "short_term": {
       "label": "4 weeks",
       "artists": [],
-      "tracks": []
+      "tracks": [
+        {
+          "name": "Blind And Frozen",
+          "artist": "Beast In Black",
+          "image": "https://i.scdn.co/image/ab67616d00004851eae389f411e0a8d740d03561",
+          "url": "https://open.spotify.com/track/7iOSeHfKU2EhSKcX7TbjKG"
+        },
+        {
+          "name": "Hunger of the Beast",
+          "artist": "DragonForce",
+          "image": "https://i.scdn.co/image/ab67616d00004851b6c278a0a387b9f859557b95",
+          "url": "https://open.spotify.com/track/1l4yG2jjnzg6XpwVKlp0R8"
+        },
+        {
+          "name": "Savior",
+          "artist": "Rise Against",
+          "image": "https://i.scdn.co/image/ab67616d00004851eaa10fffa60de320846c28be",
+          "url": "https://open.spotify.com/track/1vcxF91pWs9uNwDROuiCPB"
+        },
+        {
+          "name": "The Downfall Of Us All",
+          "artist": "A Day To Remember",
+          "image": "https://i.scdn.co/image/ab67616d000048510b02af77159866fe3e011c76",
+          "url": "https://open.spotify.com/track/1KHKeIouP04dDtl0EetgED"
+        },
+        {
+          "name": "Thnks fr th Mmrs",
+          "artist": "Fall Out Boy",
+          "image": "https://i.scdn.co/image/ab67616d00004851da071ae7564949fbbfc6904d",
+          "url": "https://open.spotify.com/track/3Zwu2K0Qa5sT6teCCHPShP"
+        }
+      ]
     },
     "medium_term": {
       "label": "6 months",
@@ -36,46 +67,31 @@
         {
           "name": "Bullet For My Valentine",
           "image": "https://i.scdn.co/image/ab6761610000f1782920e1ec5d3798d9be3b3f18",
-          "genres": [
-            "metalcore",
-            "metal"
-          ],
+          "genres": [],
           "url": "https://open.spotify.com/artist/7iWiAD5LLKyiox2grgfmUT"
         },
         {
           "name": "Nightwish",
           "image": "https://i.scdn.co/image/ab6761610000f178f3284e60d4e43c9a7b52c08d",
-          "genres": [
-            "symphonic metal",
-            "gothic metal"
-          ],
+          "genres": [],
           "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
         },
         {
           "name": "DragonForce",
           "image": "https://i.scdn.co/image/ab6761610000f178f410ec0f807cb377b006a23b",
-          "genres": [
-            "power metal",
-            "speed metal"
-          ],
+          "genres": [],
           "url": "https://open.spotify.com/artist/2pH3wEn4eYlMMIIQyKPbVR"
         },
         {
           "name": "Mägo de Oz",
           "image": "https://i.scdn.co/image/ab6761610000f178bba33fb29b7b06c34106b901",
-          "genres": [
-            "folk metal",
-            "rock en español"
-          ],
+          "genres": [],
           "url": "https://open.spotify.com/artist/5ZNxiPcbKgaNcBrERMpqeu"
         },
         {
           "name": "Linkin Park",
           "image": "https://i.scdn.co/image/ab6761610000f178527d95dabbe8b8b527e8136f",
-          "genres": [
-            "nu metal",
-            "rap metal"
-          ],
+          "genres": [],
           "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
         }
       ],
@@ -115,11 +131,46 @@
   },
   "recent": [
     {
-      "name": "Carry on Wayward Son",
-      "artist": "Kansas",
-      "image": "https://i.scdn.co/image/ab67616d000048511be40e44db112e123e5e8b51",
-      "url": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw",
-      "playedAt": "2026-09-24T13:04:42.494Z"
+      "name": "My Immortal",
+      "artist": "Evanescence",
+      "image": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432",
+      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
+      "playedAt": "2026-09-24T14:34:30.137Z"
+    },
+    {
+      "name": "Everybody's Fool",
+      "artist": "Evanescence",
+      "image": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432",
+      "url": "https://open.spotify.com/track/0tWEB6BxbI48XN79QE1JbT",
+      "playedAt": "2026-09-24T14:30:07.643Z"
+    },
+    {
+      "name": "Bring Me To Life",
+      "artist": "Evanescence",
+      "image": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432",
+      "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
+      "playedAt": "2026-09-24T14:26:51.721Z"
+    },
+    {
+      "name": "Out of Control",
+      "artist": "Battle Beast",
+      "image": "https://i.scdn.co/image/ab67616d00004851536fe3e46003fb3ebe2ebf05",
+      "url": "https://open.spotify.com/track/02A6THLfQXvqrx9IEMkQfJ",
+      "playedAt": "2026-09-24T14:17:46.149Z"
+    },
+    {
+      "name": "Planet Hell",
+      "artist": "Nightwish",
+      "image": "https://i.scdn.co/image/ab67616d00004851c7190a75bf05ad902f52c7a2",
+      "url": "https://open.spotify.com/track/4aOUcByFqMhdnMWZqUkogv",
+      "playedAt": "2026-09-24T14:13:58.341Z"
+    },
+    {
+      "name": "Emerald Sword - Re-Recorded",
+      "artist": "Rhapsody Of Fire",
+      "image": "https://i.scdn.co/image/ab67616d0000485111b32ec8f429d5bcfbc8bd21",
+      "url": "https://open.spotify.com/track/0x7SA8RlCDG6nZHQOtdRCU",
+      "playedAt": "2026-09-24T14:09:19.056Z"
     }
   ],
   "playlists": []

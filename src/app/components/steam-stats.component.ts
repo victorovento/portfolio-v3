@@ -1,4 +1,5 @@
 import { Component, computed, signal } from '@angular/core';
+import { snapshot } from '../services/snapshot';
 
 // Shape of public/assets/steam.json, written by scripts/fetch-steam.mjs.
 interface SteamGame {
@@ -229,7 +230,7 @@ interface SteamData {
   `],
 })
 export class SteamStatsComponent {
-  readonly data = signal<SteamData | null>(null);
+  readonly data = snapshot<SteamData>('assets/steam.json');
 
   readonly statusClass = computed(() => {
     const p = this.data()?.profile;
@@ -244,13 +245,6 @@ export class SteamStatsComponent {
 
   readonly maxHours = computed(() => Math.max(1, ...(this.data()?.topGames.map((g) => g.hours) ?? [])));
 
-  constructor() {
-    fetch('assets/steam.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => this.data.set(d))
-      // No snapshot yet: the box simply doesn't render.
-      .catch(() => {});
-  }
 
   // Steam art occasionally 404s; hide it rather than show a broken image.
   hideBroken(e: Event) {

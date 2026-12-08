@@ -1,4 +1,5 @@
-import { Injectable, signal } from '@angular/core';
+import { Injectable, PLATFORM_ID, inject, signal } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 import { lastfm } from '../config';
 
 export interface Track {
@@ -17,10 +18,11 @@ export class LastfmService {
   readonly nowPlaying = signal<Track | null>(null);
 
   private started = false;
+  private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
 
   /** Starts polling; safe to call more than once. */
   start() {
-    if (!this.enabled || this.started) return;
+    if (!this.enabled || this.started || !this.browser) return;
     this.started = true;
     this.load();
     setInterval(() => {
