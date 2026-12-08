@@ -1,45 +1,24 @@
-import { afterNextRender, Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { personal } from './config';
-import { LeftSidebarComponent } from './layout/left-sidebar.component';
-import { RightSidebarComponent } from './layout/right-sidebar.component';
-import { SparklesComponent } from './components/sparkles.component';
-import { RainComponent } from './components/rain.component';
-import { EasterEggComponent } from './components/easter-egg.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, LeftSidebarComponent, RightSidebarComponent, RainComponent, SparklesComponent, EasterEggComponent],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive],
   templateUrl: './app.html',
-  styleUrl: './app.scss',
 })
 export class App {
-  readonly personal = personal;
+  readonly name = personal.name;
+  readonly email = personal.email;
   readonly year = new Date().getFullYear();
 
-  readonly marquee = [
-    'welcome to victorvento.net!',
-    'software developer from melbourne, fl',
-    'now with 100% more pixels',
-    'sign up for nothing, there are no cookies here',
-    'the cat is friendly, go pet it',
+  readonly nav = [
+    { path: '/', label: 'Home' },
+    { path: '/experience', label: 'Experience' },
+    { path: '/projects', label: 'Projects' },
+    { path: '/skills', label: 'Skills' },
+    { path: '/travel', label: 'Travel' },
+    { path: '/links', label: 'Links' },
+    { path: '/contact', label: 'Contact' },
   ];
-
-  constructor() {
-    afterNextRender(() => this.greet());
-  }
-
-  private greet() {
-    console.log(
-      '%c hey there, fellow dev! 👾 %c\nPoking around the source? Say hi: ' + personal.email + '\n(psst: ↑ ↑ ↓ ↓ ← → ← → B A)',
-      'background:#e53935;color:#fff;font:bold 14px monospace;padding:4px',
-      'color:#e53935;font:12px monospace',
-    );
-  }
-
-  // The router uses hash URLs, so a plain #main link would navigate away.
-  skipToContent(e: Event) {
-    e.preventDefault();
-    document.getElementById('main')?.focus();
-  }
 }

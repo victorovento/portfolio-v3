@@ -42,14 +42,14 @@ export const routes: Routes = [
     title: t('Travel'),
     data: seo({
       description:
-        'An interactive pixel-art map of every place Victor Vento has been: 41 US states plus DC, Mexico, Canada, Central America and the Caribbean.',
+        'Every place Victor Vento has been: 41 US states plus DC, Mexico, Canada, Central America and the Caribbean.',
     }),
     loadComponent: () => import('./pages/travel.page').then((m) => m.TravelPage),
   },
   {
     path: 'links',
-    title: t('Cool Links'),
-    data: seo({ description: "Cool links and 88x31 buttons from Victor Vento's corner of the web." }),
+    title: t('Links'),
+    data: seo({ description: "Websites Victor Vento recommends: personal sites, communities and tools." }),
     loadComponent: () => import('./pages/links.page').then((m) => m.LinksPage),
   },
   {

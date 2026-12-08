@@ -2,7 +2,6 @@
 export const personal = {
   name: 'Victor Vento',
   role: 'Software Developer',
-  tagline: 'Building clean and efficient digital experiences.',
   email: 'contact@victorvento.net',
   location: 'Melbourne, FL',
   availability: 'Full-time / Freelance',
@@ -11,12 +10,10 @@ export const personal = {
     "I enjoy working across the full stack — from crafting responsive front-end interfaces to designing robust back-end services. I'm always seeking to learn new technologies and sharpen my craft.",
     "When I'm not coding, you'll find me exploring new ideas, contributing to open-source projects, or enjoying a good coffee.",
   ],
-  // Social links — update these with your actual profiles
   github: 'https://github.com/victorovento',
   linkedin: 'https://www.linkedin.com/in/vvento',
   instagram: 'https://www.instagram.com/victorovento',
-  // Place your CV at src/assets/cv.pdf
-  cvPath: 'assets/Resume.pdf',
+    cvPath: 'assets/Resume.pdf',
 };
 
 // ─── Experience ───────────────────────────────────────────────────────────────
@@ -116,16 +113,6 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
-// ─── Status box (left sidebar) ────────────────────────────────────────────────
-// Edit these whenever you feel like it and redeploy.
-export const status = {
-  feeling: 'caffeinated ☕',
-  listening: 'lofi chiptunes',
-  workingOn: 'this very website',
-  reading: 'Designing Data-Intensive Applications',
-  updated: '2026-09-24',
-};
-
 // ─── Projects ─────────────────────────────────────────────────────────────────
 export interface Project {
   name: string;
@@ -144,13 +131,13 @@ export const projects: Project[] = [
   {
     name: 'victorvento.net',
     description:
-      'This site: a hand-built retro homepage and portfolio. Angular 21 with standalone components, signals and zoneless change detection, plus build-time scripts that pull live stats from Steam, PlayStation, Spotify and GitHub.',
+      'This site: a plain, text-first personal site. Angular 21 with standalone components and signals, prerendered to static HTML at build time and served from Netlify.',
     highlights: [
-      'Node build pipeline snapshots four third-party APIs to static JSON, with graceful fallbacks, so no API key ever reaches the browser',
-      'Chiptune music synthesized in real time with the WebAudio API; canvas particle effects that respect reduced-motion settings',
-      'Pixel art rendered from code as crisp SVG; lazy-loaded routes and a responsive three-column layout',
+      'Every route is prerendered, so pages load as plain HTML and are fully indexable by search engines',
+      'Per-page titles, descriptions, canonical URLs and structured data; sitemap generated after each build',
+      'One stylesheet under 60 lines, system fonts only, no third-party scripts',
     ],
-    tech: ['Angular 21', 'TypeScript', 'Signals', 'Node.js', 'WebAudio', 'Canvas'],
+    tech: ['Angular 21', 'TypeScript', 'SSR', 'Netlify'],
     url: 'https://victorvento.net',
     repo: 'https://github.com/victorovento/portfolio-v3',
     year: '2026',
@@ -232,65 +219,30 @@ export interface CoolLink {
 }
 
 export const coolLinks: CoolLink[] = [
-  { name: 'dimden.dev', url: 'https://dimden.dev/', description: 'The personal site that inspired this redesign.' },
+  { name: 'dimden.dev', url: 'https://dimden.dev/', description: 'The personal site that inspired an earlier version of this one.' },
   { name: 'Neocities', url: 'https://neocities.org/', description: 'Free hosting for the personal web. Keeping the old internet alive.' },
   { name: '32-Bit Cafe', url: 'https://32bit.cafe/', description: 'A community of personal website enthusiasts.' },
   { name: 'Angular', url: 'https://angular.dev/', description: 'The framework this site is built with.' },
   { name: 'Hacker News', url: 'https://news.ycombinator.com/', description: 'My daily dose of tech news.' },
 ];
 
-// ─── Last.fm (live "listening to" in the status box) ─────────────────────────
-// While you're playing something that scrobbles to Last.fm, the status box
-// shows it; otherwise it falls back to status.listening. Last.fm API keys are
-// read-only and meant to be used client-side, so it's fine for this to be public.
-// Get a key at https://www.last.fm/api/account/create
-export const lastfm = {
-  username: 'victorvento',
-  apiKey: '5d54a16620fa062af350119c02baaaaf',
-};
-
-// ─── Socials (left sidebar) ───────────────────────────────────────────────────
-// `url` opens the profile; entries without one (Discord) copy `handle` instead.
+// ─── Socials (contact page) ───────────────────────────────────────────────────
+// Entries without a `url` (Discord) are shown as plain text.
 export interface Social {
   name: string;
   handle: string;
-  icon: 'instagram' | 'xlogo' | 'facebook' | 'reddit' | 'discord';
   url?: string;
 }
 
 export const socials: Social[] = [
-  { name: 'Instagram', handle: '@victorovento', icon: 'instagram', url: 'https://www.instagram.com/victorovento' },
-  { name: 'X', handle: '@victorovento', icon: 'xlogo', url: 'https://x.com/victorovento' },
-  { name: 'Facebook', handle: 'Victor Vento', icon: 'facebook', url: 'https://www.facebook.com/profile.php?id=61579601784245' },
-  { name: 'Reddit', handle: 'u/Impossible_Duty_3509', icon: 'reddit', url: 'https://www.reddit.com/user/Impossible_Duty_3509/' },
-  { name: 'Discord', handle: 'victor_vento', icon: 'discord' },
+  { name: 'Instagram', handle: '@victorovento', url: 'https://www.instagram.com/victorovento' },
+  { name: 'X', handle: '@victorovento', url: 'https://x.com/victorovento' },
+  { name: 'Facebook', handle: 'Victor Vento', url: 'https://www.facebook.com/profile.php?id=61579601784245' },
+  { name: 'Reddit', handle: 'u/Impossible_Duty_3509', url: 'https://www.reddit.com/user/Impossible_Duty_3509/' },
+  { name: 'Discord', handle: 'victor_vento' },
 ];
 
-// ─── Fortune cookie (right sidebar) ───────────────────────────────────────────
-export const fortunes: string[] = [
-  'It works on your machine. Ship the machine.',
-  'A bug fixed at 2am is two bugs by 9am.',
-  'Your next commit message will be "fix". Again.',
-  'There are 10 kinds of people: those who get binary and those who don\'t.',
-  'The cache is always the problem. Unless it\'s DNS.',
-  'You will find the missing semicolon in the last place you look.',
-  'Today is a good day to delete code.',
-  'Weeks of coding can save you hours of planning.',
-  'A clean git history is a myth, like the Loch Ness monster.',
-  'Rubber duck debugging: the duck knows. The duck always knows.',
-  'You will soon rewrite this in a new framework. Resist.',
-  'Lucky numbers: 200, 201, 204. Unlucky: 500.',
-];
-
-// ─── Site stats (right sidebar) ───────────────────────────────────────────────
-export const site = {
-  onlineSince: '2026-03-28',
-  // Reset this when something breaks in production.
-  lastBug: '2026-09-24',
-};
-
-// ─── Travel map (travel page) ─────────────────────────────────────────────────
-// Names must match the map's regions (Natural Earth names).
+// ─── Travel (travel page) ─────────────────────────────────────────────────
 export interface Place {
   region: string;
   cities?: string[];
@@ -314,10 +266,6 @@ export const travel = {
     { region: 'Nuevo León', cities: ['Monterrey'] },
     { region: 'Tamaulipas', cities: ['Reynosa'] },
   ] as Place[],
-  // Visited as a whole (no subdivisions on the map).
+  // Visited as a whole.
   countries: ['Cuba', 'Guatemala', 'Honduras', 'Nicaragua', 'Puerto Rico'],
-  markers: [
-    { label: 'born here', icon: 'star', lat: 22.0, lon: -79.5, where: 'Cuba' },
-    { label: 'home', icon: 'home', lat: 28.0836, lon: -80.6081, where: 'Melbourne, FL' },
-  ] as const,
 };

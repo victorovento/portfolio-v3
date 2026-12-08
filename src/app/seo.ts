@@ -5,7 +5,7 @@ import { ActivatedRouteSnapshot, RouterStateSnapshot, TitleStrategy } from '@ang
 export const SITE_URL = 'https://victorvento.net';
 const DEFAULT_TITLE = 'Victor Vento | Software Developer';
 export const DEFAULT_DESCRIPTION =
-  'Victor Vento is a software developer in Melbourne, FL building fast Angular, TypeScript and Node.js apps on Google Cloud. Projects, experience and a retro personal homepage.';
+  'Victor Vento is a software developer in Melbourne, FL building fast Angular, TypeScript and Node.js apps on Google Cloud. Work experience, open-source projects and more.';
 
 /** Route `data` keys read by the SEO strategy. */
 export interface SeoData {
