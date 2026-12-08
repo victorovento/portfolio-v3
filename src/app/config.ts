@@ -11,7 +11,6 @@ export const personal = {
     "I'm Victor Vento, a software developer in Melbourne, Florida. I build web applications with Angular, TypeScript and Node.js and run them on Google Cloud. I've been writing software professionally since 2022.",
     'Since January 2024 I have worked at WELS Systems Foundation, building the PreK.Club platform: serverless microservices on Google Cloud, server-rendered Angular apps tuned for SEO and Core Web Vitals, Stripe payment flows, and CI/CD pipelines with GitHub Actions and Azure Pipelines.',
     "I'm also co-founder and lead developer of MyPetLogger, a private, offline-first pet health app for iOS and Android. Before that I worked as a freelance full-stack developer, and as an intern at ETECSA, Cuba's telecommunications company, where I built a repair management system with Node.js and MongoDB.",
-    "I'm open to full-time and freelance roles. Email is the fastest way to reach me.",
   ],
   github: 'https://github.com/victorovento',
   linkedin: 'https://www.linkedin.com/in/vvento',
