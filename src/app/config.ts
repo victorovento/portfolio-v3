@@ -5,12 +5,11 @@ export const personal = {
   email: 'contact@victorvento.net',
   location: 'Melbourne, FL',
   availability: 'Full-time and freelance roles',
-  // Factual, keyword-rich bio: name, role, location, stack and employers in the
-  // first lines, for search engines and recruiters skimming the page.
   bio: [
-    "I'm Victor Vento, a software developer in Melbourne, Florida. I build web applications with Angular, TypeScript and Node.js and run them on Google Cloud. I've been writing software professionally since 2022.",
-    'Since January 2024 I have worked at WELS Systems Foundation, building the PreK.Club platform: serverless microservices on Google Cloud, server-rendered Angular apps tuned for SEO and Core Web Vitals, Stripe payment flows, and CI/CD pipelines with GitHub Actions and Azure Pipelines.',
-    "I'm also co-founder and lead developer of MyPetLogger, a private, offline-first pet health app for iOS and Android. Before that I worked as a freelance full-stack developer, and as an intern at ETECSA, Cuba's telecommunications company, where I built a repair management system with Node.js and MongoDB.",
+    "I'm Victor Vento, a software developer in Melbourne, Florida.",
+    'At WELS Systems Foundation I build PreK.Club: the Angular front end, the Node.js services behind it on Google Cloud, and the Stripe payments in between.',
+    'On the side, I co-founded MyPetLogger, a pet health app for iPhone and Android that keeps everything on your phone.',
+    'Before that I freelanced, and before that I was an intern at ETECSA, the phone company in Cuba, where I was born.',
   ],
   github: 'https://github.com/victorovento',
   linkedin: 'https://www.linkedin.com/in/vvento',
