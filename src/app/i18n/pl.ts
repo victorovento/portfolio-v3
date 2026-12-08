@@ -16,7 +16,7 @@ export const pl: Content = {
         'Victor Vento – projekty: MyPetLogger, natywna aplikacja o zdrowiu zwierząt na iOS i Androida, aplikacje Angular z SSR, strona w 15 językach i programy desktopowe.',
       skills:
         'Victor Vento – technologie: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, mikroserwisy serverless, NoSQL, SQL, Docker i GitHub Actions.',
-      links: 'Victor Vento po godzinach: jego loty w serwisie Flightradar24, gry na PC na Steamie i trofea z PlayStation w serwisie PSNProfiles.',
+      links: 'Victor Vento po godzinach: loty w Flightradar24, gry na PC na Steamie, trofea z PlayStation w PSNProfiles i filmy w IMDb.',
       contact: 'Kontakt: Victor Vento, programista z Melbourne na Florydzie. E-mail, GitHub, LinkedIn i inne profile oraz CV do pobrania w formacie PDF.',
       notFound: 'Tej strony nie ma na victorvento.net. Zajrzyj na stronę główną: Victor Vento, programista z Melbourne na Florydzie – projekty i doświadczenie.',
     },
@@ -46,7 +46,7 @@ export const pl: Content = {
       experience: 'gdzie pracowałem.',
       projects: 'MyPetLogger i inne rzeczy, które zbudowałem.',
       skills: 'języki, frameworki i narzędzia.',
-      links: 'moje loty i gry.',
+      links: 'moje loty, gry i filmy.',
       contact: 'e-mail i profile.',
     },
     facts: 'W skrócie',
@@ -206,6 +206,7 @@ export const pl: Content = {
       'https://my.flightradar24.com/victorvento': 'Wszystkie moje loty zapisane na mapie.',
       'https://steamcommunity.com/id/victorvento/': 'Gry na PC, w które gram na Steamie.',
       'https://psnprofiles.com/victorvento': 'Moje gry i trofea z PlayStation.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Filmy i seriale, które obejrzałem.',
     },
   },
   contact: {

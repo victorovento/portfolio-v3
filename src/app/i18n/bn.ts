@@ -13,7 +13,7 @@ export const bn: Content = {
         'Victor Vento-র প্রজেক্ট: MyPetLogger, পোষা প্রাণীর স্বাস্থ্যের নেটিভ iOS ও Android অ্যাপ; Angular SSR ওয়েব অ্যাপ; ১৫টি ভাষার স্ট্যাটিক সাইট; এবং C#, Java ও C++-এ ডেস্কটপ টুল।',
       skills:
         'Victor Vento-র টেক স্ট্যাক: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, সার্ভারলেস মাইক্রোসার্ভিস, NoSQL, SQL, Docker ও GitHub Actions।',
-      links: 'কাজের বাইরে Victor Vento: Flightradar24-এ তাঁর ফ্লাইট, Steam-এ পিসি গেম আর PSNProfiles-এ PlayStation ট্রফি।',
+      links: 'কাজের বাইরে Victor Vento: Flightradar24-এ ফ্লাইট, Steam-এ পিসি গেম, PSNProfiles-এ PlayStation ট্রফি আর IMDb-তে সিনেমা।',
       contact: 'ফ্লোরিডার মেলবোর্নের সফটওয়্যার ডেভেলপার Victor Vento-র সঙ্গে যোগাযোগ করুন: ইমেইল, GitHub, LinkedIn ও আরও অনেক কিছু।',
       notFound: 'এই পেজটি victorvento.net-এ নেই। ঠিকানাটি আবার দেখে নিন, অথবা হোম পেজ থেকে Victor Vento-র সাইটের বাকি সব দেখুন।',
     },
@@ -43,7 +43,7 @@ export const bn: Content = {
       experience: 'যেখানে যেখানে কাজ করেছি।',
       projects: 'MyPetLogger আর আমার বানানো অন্যান্য জিনিস।',
       skills: 'প্রোগ্রামিং ভাষা, ফ্রেমওয়ার্ক ও টুল।',
-      links: 'আমার ফ্লাইট আর গেম।',
+      links: 'আমার ফ্লাইট, গেম আর সিনেমা।',
       contact: 'ইমেইল ও প্রোফাইল।',
     },
     facts: 'সংক্ষেপে',
@@ -203,6 +203,7 @@ export const bn: Content = {
       'https://my.flightradar24.com/victorvento': 'আমার সব ফ্লাইট, মানচিত্রে লেখা।',
       'https://steamcommunity.com/id/victorvento/': 'Steam-এ যেসব পিসি গেম খেলি।',
       'https://psnprofiles.com/victorvento': 'আমার PlayStation গেম আর ট্রফি।',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'যেসব সিনেমা আর সিরিজ দেখেছি।',
     },
   },
   contact: {

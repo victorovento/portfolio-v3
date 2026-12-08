@@ -27,7 +27,7 @@ export const ar: Content = {
         'مشاريع Victor Vento: تطبيق MyPetLogger الأصلي لصحة الحيوانات الأليفة على iOS وAndroid، وتطبيقات ويب Angular مع SSR، وموقع ثابت بـ15 لغة، وأدوات سطح مكتب بلغات C#‎ وJava وC++‎.',
       skills:
         'التقنيات التي يستخدمها Victor Vento: Angular وTypeScript وRxJS وNode.js وGoogle Cloud وSwift وKotlin، والخدمات المصغّرة serverless، وNoSQL وSQL وDocker وGitHub Actions.',
-      links: 'Victor Vento خارج العمل: رحلاته الجوية على Flightradar24، وألعاب الكمبيوتر على Steam، وكؤوس PlayStation على PSNProfiles.',
+      links: 'Victor Vento خارج العمل: رحلاته على Flightradar24، وألعاب الكمبيوتر على Steam، وكؤوس PlayStation على PSNProfiles، والأفلام على IMDb.',
       contact:
         'تواصل مع Victor Vento، مطوّر البرمجيات في ملبورن بولاية فلوريدا: البريد الإلكتروني وGitHub وLinkedIn وغيرها.',
       notFound: 'هذه الصفحة غير موجودة على victorvento.net.',
@@ -58,7 +58,7 @@ export const ar: Content = {
       experience: 'الأماكن التي عملت فيها.',
       projects: 'MyPetLogger وأشياء أخرى صنعتها.',
       skills: 'لغات البرمجة وأطر العمل والأدوات.',
-      links: 'رحلاتي الجوية وألعابي.',
+      links: 'رحلاتي وألعابي وأفلامي.',
       contact: 'البريد الإلكتروني والحسابات.',
     },
     facts: 'معلومات سريعة',
@@ -218,6 +218,7 @@ export const ar: Content = {
       'https://my.flightradar24.com/victorvento': 'كل رحلاتي الجوية مسجّلة على خريطة.',
       'https://steamcommunity.com/id/victorvento/': 'ألعاب الكمبيوتر التي ألعبها على Steam.',
       'https://psnprofiles.com/victorvento': 'ألعابي وكؤوسي على PlayStation.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'الأفلام والمسلسلات التي شاهدتها.',
     },
   },
   contact: {

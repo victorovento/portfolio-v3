@@ -13,7 +13,7 @@ export const zh: Content = {
         'Victor Vento 的项目：原生 iOS 和 Android 宠物健康 App MyPetLogger、Angular SSR Web 应用、支持 15 种语言的静态网站，以及用 C#、Java 和 C++ 编写的桌面工具。',
       skills:
         'Victor Vento 的技术栈：Angular、TypeScript、RxJS、Node.js、Google Cloud、Swift、Kotlin、无服务器微服务、NoSQL、SQL、Docker 和 GitHub Actions。',
-      links: '工作之外的 Victor Vento：Flightradar24 上的飞行记录、Steam 上的 PC 游戏，以及 PSNProfiles 上的 PlayStation 奖杯。',
+      links: '工作之外的 Victor Vento：Flightradar24 上的飞行记录、Steam 上的 PC 游戏、PSNProfiles 上的 PlayStation 奖杯，以及 IMDb 上的电影。',
       contact:
         '联系 Victor Vento——佛罗里达州墨尔本的软件开发工程师。可以通过邮件、GitHub、LinkedIn 等方式找到他。',
       notFound: 'Victor Vento 的个人网站 victorvento.net 上没有这个页面。',
@@ -44,7 +44,7 @@ export const zh: Content = {
       experience: '我工作过的地方。',
       projects: 'MyPetLogger 和我做过的其他东西。',
       skills: '编程语言、框架和工具。',
-      links: '我的航班和游戏。',
+      links: '我的航班、游戏和电影。',
       contact: '邮箱和各平台主页。',
     },
     facts: '基本信息',
@@ -203,6 +203,7 @@ export const zh: Content = {
       'https://my.flightradar24.com/victorvento': '我坐过的所有航班，都记录在地图上。',
       'https://steamcommunity.com/id/victorvento/': '我在 Steam 上玩的 PC 游戏。',
       'https://psnprofiles.com/victorvento': '我的 PlayStation 游戏和奖杯。',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': '我看过的电影和剧集。',
     },
   },
   contact: {

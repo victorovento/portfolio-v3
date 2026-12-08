@@ -13,7 +13,7 @@ export const hi: Content = {
         'Victor Vento के प्रोजेक्ट: MyPetLogger, पालतू जानवरों की सेहत का नेटिव iOS और Android ऐप; Angular SSR वेब ऐप; 15 भाषाओं वाली स्टैटिक साइट; और C#, Java व C++ में डेस्कटॉप टूल।',
       skills:
         'Victor Vento का टेक स्टैक: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, सर्वरलेस माइक्रोसर्विसेज़, NoSQL, SQL, Docker और GitHub Actions।',
-      links: 'काम के बाहर Victor Vento: Flightradar24 पर उनकी उड़ानें, Steam पर PC गेम और PSNProfiles पर PlayStation ट्रॉफ़ियाँ।',
+      links: 'काम के बाहर Victor Vento: Flightradar24 पर उड़ानें, Steam पर PC गेम, PSNProfiles पर PlayStation ट्रॉफ़ियाँ और IMDb पर फ़िल्में।',
       contact: 'मेलबर्न, फ़्लोरिडा के सॉफ़्टवेयर डेवलपर Victor Vento से संपर्क करें: ईमेल, GitHub, LinkedIn और बहुत कुछ। हर ईमेल पढ़ा जाता है।',
       notFound: 'यह पेज victorvento.net पर मौजूद नहीं है। पता जाँच लें, या होम पेज से Victor Vento की साइट पर बाकी सब कुछ देखें।',
     },
@@ -43,7 +43,7 @@ export const hi: Content = {
       experience: 'जहाँ-जहाँ मैंने काम किया है।',
       projects: 'MyPetLogger और मेरी बनाई दूसरी चीज़ें।',
       skills: 'भाषाएँ, फ़्रेमवर्क और टूल।',
-      links: 'मेरी उड़ानें और गेम।',
+      links: 'मेरी उड़ानें, गेम और फ़िल्में।',
       contact: 'ईमेल और प्रोफ़ाइल।',
     },
     facts: 'एक नज़र में',
@@ -203,6 +203,7 @@ export const hi: Content = {
       'https://my.flightradar24.com/victorvento': 'मेरी सारी उड़ानें, नक्शे पर दर्ज।',
       'https://steamcommunity.com/id/victorvento/': 'वे PC गेम जो मैं Steam पर खेलता हूँ।',
       'https://psnprofiles.com/victorvento': 'मेरे PlayStation गेम और ट्रॉफ़ियाँ।',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'फ़िल्में और सीरीज़ जो मैंने देखी हैं।',
     },
   },
   contact: {

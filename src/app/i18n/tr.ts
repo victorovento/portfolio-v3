@@ -29,7 +29,7 @@ export const tr: Content = {
         "Victor Vento'nun projeleri: iOS ve Android için native evcil hayvan uygulaması MyPetLogger, SSR'lı Angular uygulamaları, 15 dilli bir site, C#, Java ve C++ araçları.",
       skills:
         "Victor Vento'nun teknolojileri: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless mikroservisler, NoSQL, SQL, Docker ve GitHub Actions.",
-      links: "İş dışında Victor Vento: Flightradar24'teki uçuşları, Steam'deki PC oyunları ve PSNProfiles'taki PlayStation kupaları.",
+      links: "İş dışında Victor Vento: Flightradar24'teki uçuşları, Steam'deki PC oyunları, PSNProfiles'taki PlayStation kupaları ve IMDb'deki filmleri.",
       contact: "Melbourne, Florida'da yazılım geliştirici Victor Vento ile iletişime geçin: e-posta, GitHub, LinkedIn ve diğer profiller. PDF özgeçmiş de burada.",
       notFound: "Bu sayfa victorvento.net'te yok. Yazılım geliştirici Victor Vento'nun projeleri ve deneyimiyle ilgili bilgiler için ana sayfaya dönebilirsiniz.",
     },
@@ -59,7 +59,7 @@ export const tr: Content = {
       experience: 'çalıştığım yerler.',
       projects: 'MyPetLogger ve geliştirdiğim diğer şeyler.',
       skills: "diller, framework'ler ve araçlar.",
-      links: 'uçuşlarım ve oyunlarım.',
+      links: 'uçuşlarım, oyunlarım ve filmlerim.',
       contact: 'e-posta ve profiller.',
     },
     facts: 'Kısaca',
@@ -219,6 +219,7 @@ export const tr: Content = {
       'https://my.flightradar24.com/victorvento': 'Tüm uçuşlarım, harita üzerinde.',
       'https://steamcommunity.com/id/victorvento/': "Steam'de oynadığım PC oyunları.",
       'https://psnprofiles.com/victorvento': 'PlayStation oyunlarım ve kupalarım.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'İzlediğim filmler ve diziler.',
     },
   },
   contact: {

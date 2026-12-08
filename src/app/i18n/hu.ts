@@ -13,7 +13,7 @@ export const hu: Content = {
         'Victor Vento projektjei: a MyPetLogger háziállat-egészségügyi app (iOS, Android), Angular SSR-rel, 15 nyelvű weboldal, asztali eszközök C#-ban, Javában és C++-ban.',
       skills:
         'Victor Vento technológiái: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless mikroszolgáltatások, NoSQL, SQL, Docker és GitHub Actions.',
-      links: 'Victor Vento a munkán kívül: repülőútjai, PC-s játékai és PlayStation-trófeái a Flightradar24, a Steam és a PSNProfiles oldalán.',
+      links: 'Victor Vento a munkán kívül: repülőutak a Flightradar24-en, PC-s játékok a Steamen, PlayStation-trófeák a PSNProfilesen és filmek az IMDb-n.',
       contact: 'Vegye fel a kapcsolatot Victor Vento floridai szoftverfejlesztővel: e-mail, GitHub, LinkedIn és további profilok, valamint önéletrajz PDF-ben.',
       notFound: 'Ez az oldal nem létezik a victorvento.net-en. Látogasson el Victor Vento szoftverfejlesztő kezdőlapjára, ahol a projektjeit és a tapasztalatát találja.',
     },
@@ -43,7 +43,7 @@ export const hu: Content = {
       experience: 'hol dolgoztam eddig.',
       projects: 'a MyPetLogger és más dolgok, amelyeket készítettem.',
       skills: 'nyelvek, keretrendszerek és eszközök.',
-      links: 'repülőutaim és játékaim.',
+      links: 'repülőutaim, játékaim és filmjeim.',
       contact: 'e-mail és profilok.',
     },
     facts: 'Röviden',
@@ -203,6 +203,7 @@ export const hu: Content = {
       'https://my.flightradar24.com/victorvento': 'Az összes repülőutam egy térképen.',
       'https://steamcommunity.com/id/victorvento/': 'A PC-s játékok, amelyekkel a Steamen játszom.',
       'https://psnprofiles.com/victorvento': 'PlayStation-játékaim és trófeáim.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Filmek és sorozatok, amelyeket láttam.',
     },
   },
   contact: {

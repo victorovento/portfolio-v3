@@ -13,7 +13,7 @@ export const nl: Content = {
         'Projecten van Victor Vento: MyPetLogger, een native huisdierenapp voor iOS en Android, Angular met SSR, een site in 15 talen en desktoptools in C#, Java en C++.',
       skills:
         'De tech stack van Victor Vento: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless microservices, NoSQL, SQL, Docker en GitHub Actions.',
-      links: 'Victor Vento buiten het werk: zijn vluchten op Flightradar24, zijn pc-games op Steam en zijn PlayStation-trofeeën op PSNProfiles.',
+      links: 'Victor Vento buiten het werk: vluchten op Flightradar24, pc-games op Steam, PlayStation-trofeeën op PSNProfiles en films op IMDb.',
       contact: 'Neem contact op met Victor Vento, softwareontwikkelaar in Melbourne, Florida: via e-mail, GitHub, LinkedIn en andere profielen. Met cv als pdf.',
       notFound: 'Deze pagina bestaat niet op victorvento.net. Ga naar de homepage van Victor Vento, softwareontwikkelaar in Melbourne, Florida, voor projecten en ervaring.',
     },
@@ -43,7 +43,7 @@ export const nl: Content = {
       experience: 'waar ik heb gewerkt.',
       projects: 'MyPetLogger en andere dingen die ik heb gebouwd.',
       skills: 'talen, frameworks en tools.',
-      links: 'mijn vluchten en games.',
+      links: 'mijn vluchten, games en films.',
       contact: 'e-mail en profielen.',
     },
     facts: 'Feiten',
@@ -203,6 +203,7 @@ export const nl: Content = {
       'https://my.flightradar24.com/victorvento': 'Al mijn vluchten, bijgehouden op een kaart.',
       'https://steamcommunity.com/id/victorvento/': 'De pc-games die ik op Steam speel.',
       'https://psnprofiles.com/victorvento': 'Mijn PlayStation-games en -trofeeën.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Films en series die ik heb gezien.',
     },
   },
   contact: {

@@ -13,7 +13,7 @@ export const ms: Content = {
         'Projek Victor Vento: MyPetLogger, aplikasi kesihatan haiwan peliharaan asli untuk iOS dan Android; web Angular SSR; laman 15 bahasa; dan aplikasi C#, Java, C++.',
       skills:
         'Teknologi Victor Vento: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, mikroperkhidmatan serverless, NoSQL, SQL, Docker dan GitHub Actions.',
-      links: 'Victor Vento di luar kerja: penerbangannya di Flightradar24, permainan PC di Steam dan trofi PlayStation di PSNProfiles.',
+      links: 'Victor Vento di luar kerja: penerbangan di Flightradar24, permainan PC di Steam, trofi PlayStation di PSNProfiles dan filem di IMDb.',
       contact:
         'Hubungi Victor Vento, pembangun perisian di Melbourne, Florida, melalui e-mel, GitHub, LinkedIn dan profil lain. Setiap e-mel akan dibaca.',
       notFound:
@@ -45,7 +45,7 @@ export const ms: Content = {
       experience: 'tempat saya pernah bekerja.',
       projects: 'MyPetLogger dan perkara lain yang pernah saya bina.',
       skills: 'bahasa pengaturcaraan, rangka kerja dan alatan.',
-      links: 'penerbangan dan permainan saya.',
+      links: 'penerbangan, permainan dan filem saya.',
       contact: 'e-mel dan profil.',
     },
     facts: 'Ringkasan',
@@ -205,6 +205,7 @@ export const ms: Content = {
       'https://my.flightradar24.com/victorvento': 'Semua penerbangan saya, direkodkan pada peta.',
       'https://steamcommunity.com/id/victorvento/': 'Permainan PC yang saya main di Steam.',
       'https://psnprofiles.com/victorvento': 'Permainan dan trofi PlayStation saya.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Filem dan siri yang telah saya tonton.',
     },
   },
   contact: {

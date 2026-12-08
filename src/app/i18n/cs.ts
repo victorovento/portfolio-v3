@@ -18,7 +18,7 @@ export const cs: Content = {
         'Projekty Victora Venta: nativní aplikace MyPetLogger pro iOS a Android, weby v Angularu s SSR, statický web v 15 jazycích, desktopové nástroje v C#, Javě a C++.',
       skills:
         'Technologie Victora Venta: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless mikroslužby, NoSQL, SQL, Docker a GitHub Actions.',
-      links: 'Victor Vento mimo práci: jeho lety na webu Flightradar24, počítačové hry na Steamu a trofeje z PlayStationu na webu PSNProfiles.',
+      links: 'Victor Vento mimo práci: lety na Flightradar24, počítačové hry na Steamu, trofeje z PlayStationu na PSNProfiles a filmy na IMDb.',
       contact: 'Jak se spojit s Victorem Ventem, vývojářem softwaru z Melbourne na Floridě: e-mail, GitHub, LinkedIn a další profily. Životopis ke stažení v PDF.',
       notFound: 'Tato stránka na victorvento.net neexistuje. Pokračujte na úvodní stránku Victora Venta, vývojáře softwaru z Melbourne na Floridě.',
     },
@@ -48,7 +48,7 @@ export const cs: Content = {
       experience: 'kde jsem pracoval.',
       projects: 'MyPetLogger a další věci, které jsem vytvořil.',
       skills: 'jazyky, frameworky a nástroje.',
-      links: 'moje lety a hry.',
+      links: 'moje lety, hry a filmy.',
       contact: 'e-mail a profily.',
     },
     facts: 'V kostce',
@@ -208,6 +208,7 @@ export const cs: Content = {
       'https://my.flightradar24.com/victorvento': 'Všechny moje lety zaznamenané na mapě.',
       'https://steamcommunity.com/id/victorvento/': 'Počítačové hry, které hraju na Steamu.',
       'https://psnprofiles.com/victorvento': 'Moje hry a trofeje z PlayStationu.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Filmy a seriály, které jsem viděl.',
     },
   },
   contact: {

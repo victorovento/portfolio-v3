@@ -13,7 +13,7 @@ export const no: Content = {
         'Prosjekter av Victor Vento: dyrehelseappen MyPetLogger (iOS og Android), Angular med SSR, et nettsted på 15 språk og skrivebordsverktøy i C#, Java og C++.',
       skills:
         'Victor Ventos teknologier: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverløse mikrotjenester, NoSQL, SQL, Docker og GitHub Actions.',
-      links: 'Victor Vento utenfor jobben: flyreisene hans på Flightradar24, PC-spillene hans på Steam og PlayStation-troféene hans på PSNProfiles.',
+      links: 'Victor Vento utenfor jobben: flyreiser på Flightradar24, PC-spill på Steam, PlayStation-troféer på PSNProfiles og filmer på IMDb.',
       contact: 'Ta kontakt med Victor Vento, programvareutvikler i Melbourne i Florida: e-post, GitHub, LinkedIn og andre profiler, og CV-en som PDF.',
       notFound: 'Denne siden finnes ikke på victorvento.net. Gå til forsiden til Victor Vento, programvareutvikler i Florida, for prosjekter og erfaring.',
     },
@@ -43,7 +43,7 @@ export const no: Content = {
       experience: 'hvor jeg har jobbet.',
       projects: 'MyPetLogger og andre ting jeg har laget.',
       skills: 'språk, rammeverk og verktøy.',
-      links: 'flyreisene og spillene mine.',
+      links: 'flyreisene, spillene og filmene mine.',
       contact: 'e-post og profiler.',
     },
     facts: 'Fakta',
@@ -203,6 +203,7 @@ export const no: Content = {
       'https://my.flightradar24.com/victorvento': 'Alle flyreisene mine, loggført på et kart.',
       'https://steamcommunity.com/id/victorvento/': 'PC-spillene jeg spiller på Steam.',
       'https://psnprofiles.com/victorvento': 'PlayStation-spillene og -troféene mine.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Filmer og serier jeg har sett.',
     },
   },
   contact: {

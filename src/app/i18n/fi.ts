@@ -13,7 +13,7 @@ export const fi: Content = {
         'Victor Venton projektit: lemmikkien terveyssovellus MyPetLogger (iOS, Android), Angular ja SSR, 15-kielinen sivusto ja työpöytätyökaluja C#:lla, Javalla ja C++:lla.',
       skills:
         'Victor Venton osaaminen: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless-mikropalvelut, NoSQL, SQL, Docker ja GitHub Actions.',
-      links: 'Victor Vento työn ulkopuolella: lennot Flightradar24-palvelussa, PC-pelit Steamissa ja PlayStation-pokaalit PSNProfiles-sivustolla.',
+      links: 'Victor Vento työn ulkopuolella: lennot Flightradar24:ssä, PC-pelit Steamissa, PlayStation-pokaalit PSNProfilesissa ja elokuvat IMDb:ssä.',
       contact: 'Ota yhteyttä Victor Ventoon, ohjelmistokehittäjään Melbournessa Floridassa: sähköposti, GitHub, LinkedIn ja muut profiilit sekä ansioluettelo PDF:nä.',
       notFound: 'Tätä sivua ei ole victorvento.netissä. Siirry Victor Venton etusivulle, josta löydät hänen projektinsa ja työkokemuksensa.',
     },
@@ -43,7 +43,7 @@ export const fi: Content = {
       experience: 'missä olen ollut töissä.',
       projects: 'MyPetLogger ja muuta, mitä olen tehnyt.',
       skills: 'kielet, sovelluskehykset ja työkalut.',
-      links: 'lentoni ja pelini.',
+      links: 'lentoni, pelini ja elokuvani.',
       contact: 'sähköposti ja profiilit.',
     },
     facts: 'Perustiedot',
@@ -203,6 +203,7 @@ export const fi: Content = {
       'https://my.flightradar24.com/victorvento': 'Kaikki lentoni kartalle kirjattuina.',
       'https://steamcommunity.com/id/victorvento/': 'PC-pelit, joita pelaan Steamissa.',
       'https://psnprofiles.com/victorvento': 'PlayStation-pelini ja -pokaalini.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Elokuvat ja sarjat, jotka olen katsonut.',
     },
   },
   contact: {

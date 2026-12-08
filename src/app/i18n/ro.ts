@@ -19,7 +19,7 @@ export const ro: Content = {
         'Proiectele lui Victor Vento: MyPetLogger, aplicație nativă iOS și Android pentru animale; aplicații Angular cu SSR; un site în 15 limbi; C#, Java, C++.',
       skills:
         'Tehnologiile lui Victor Vento: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, microservicii serverless, NoSQL, SQL, Docker și GitHub Actions.',
-      links: 'Victor Vento în afara serviciului: zborurile sale pe Flightradar24, jocurile de PC pe Steam și trofeele PlayStation pe PSNProfiles.',
+      links: 'Victor Vento în afara serviciului: zboruri pe Flightradar24, jocuri de PC pe Steam, trofee PlayStation pe PSNProfiles și filme pe IMDb.',
       contact:
         'Cum îl contactați pe Victor Vento, dezvoltator software în Melbourne, Florida: e-mail, GitHub, LinkedIn și alte profiluri. CV în format PDF.',
       notFound:
@@ -51,7 +51,7 @@ export const ro: Content = {
       experience: 'unde am lucrat.',
       projects: 'MyPetLogger și alte lucruri pe care le-am construit.',
       skills: 'limbaje, framework-uri și unelte.',
-      links: 'zborurile și jocurile mele.',
+      links: 'zborurile, jocurile și filmele mele.',
       contact: 'e-mail și profiluri.',
     },
     facts: 'Pe scurt',
@@ -211,6 +211,7 @@ export const ro: Content = {
       'https://my.flightradar24.com/victorvento': 'Toate zborurile mele, înregistrate pe o hartă.',
       'https://steamcommunity.com/id/victorvento/': 'Jocurile de PC pe care le joc pe Steam.',
       'https://psnprofiles.com/victorvento': 'Jocurile și trofeele mele de PlayStation.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Filmele și serialele pe care le-am văzut.',
     },
   },
   contact: {

@@ -99,6 +99,7 @@ export const coolLinks = [
   { name: 'Flightradar24', url: 'https://my.flightradar24.com/victorvento' },
   { name: 'Steam', url: 'https://steamcommunity.com/id/victorvento/' },
   { name: 'PSNProfiles', url: 'https://psnprofiles.com/victorvento' },
+  { name: 'IMDb', url: 'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/' },
 ];
 
 // ─── Socials (contact page) ───────────────────────────────────────────────────

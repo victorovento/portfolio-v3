@@ -13,7 +13,7 @@ export const ko: Content = {
         'Victor Vento의 프로젝트: iOS·Android 네이티브 반려동물 건강 앱 MyPetLogger, Angular SSR 웹 앱, 15개 언어 정적 사이트, C#·Java·C++ 데스크톱 도구.',
       skills:
         'Victor Vento의 기술 스택: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, 서버리스 마이크로서비스, NoSQL, SQL, Docker, GitHub Actions.',
-      links: '업무 밖의 Victor Vento: Flightradar24의 비행 기록, Steam의 PC 게임, PSNProfiles의 PlayStation 트로피.',
+      links: '업무 밖의 Victor Vento: Flightradar24의 비행 기록, Steam의 PC 게임, PSNProfiles의 PlayStation 트로피, IMDb의 영화.',
       contact: '플로리다주 멜버른의 소프트웨어 개발자 Victor Vento에게 연락하기: 이메일, GitHub, LinkedIn 등.',
       notFound: 'Victor Vento의 개인 사이트 victorvento.net에 존재하지 않는 페이지입니다.',
     },
@@ -43,7 +43,7 @@ export const ko: Content = {
       experience: '제가 일해 온 곳.',
       projects: 'MyPetLogger를 비롯해 제가 만든 것들.',
       skills: '언어, 프레임워크, 도구.',
-      links: '항공편 기록과 게임.',
+      links: '항공편 기록, 게임, 영화.',
       contact: '이메일과 프로필.',
     },
     facts: '기본 정보',
@@ -203,6 +203,7 @@ export const ko: Content = {
       'https://my.flightradar24.com/victorvento': '지금까지 탄 모든 항공편을 지도에 기록했습니다.',
       'https://steamcommunity.com/id/victorvento/': 'Steam에서 즐기는 PC 게임입니다.',
       'https://psnprofiles.com/victorvento': 'PlayStation 게임과 트로피입니다.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': '지금까지 본 영화와 TV 시리즈입니다.',
     },
   },
   contact: {

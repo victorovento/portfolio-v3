@@ -13,7 +13,7 @@ export const ja: Content = {
         'Victor Ventoのプロジェクト。ペット健康管理アプリMyPetLogger、AngularのSSR Webアプリ、15言語対応の静的サイト、C#・Java・C++のデスクトップツールなど。',
       skills:
         'Victor Ventoの技術スタック：Angular、TypeScript、RxJS、Node.js、Google Cloud、Swift、Kotlin、NoSQL、SQL、Docker、GitHub Actionsなど。',
-      links: '仕事以外のVictor Vento：Flightradar24のフライト記録、SteamのPCゲーム、PSNProfilesのPlayStationトロフィー。',
+      links: '仕事以外のVictor Vento：Flightradar24のフライト記録、SteamのPCゲーム、PSNProfilesのPlayStationトロフィー、IMDbの映画。',
       contact: 'フロリダ州メルボルンのソフトウェアエンジニア、Victor Ventoへの連絡先。メール、GitHub、LinkedInなど。',
       notFound: 'お探しのページは、Victor Ventoのサイト（victorvento.net）には存在しません。URLを確認するか、トップページからお探しください。',
     },
@@ -43,7 +43,7 @@ export const ja: Content = {
       experience: 'これまでの職歴。',
       projects: 'MyPetLoggerなど、これまでに作ったもの。',
       skills: '使っている言語、フレームワーク、ツール。',
-      links: 'フライトの記録とゲーム。',
+      links: 'フライトの記録、ゲーム、映画。',
       contact: 'メールアドレスと各種プロフィール。',
     },
     facts: '基本情報',
@@ -203,6 +203,7 @@ export const ja: Content = {
       'https://my.flightradar24.com/victorvento': 'これまでのフライトを地図に記録しています。',
       'https://steamcommunity.com/id/victorvento/': 'Steamで遊んでいるPCゲーム。',
       'https://psnprofiles.com/victorvento': 'PlayStationのゲームとトロフィー。',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'これまでに観た映画やドラマ。',
     },
   },
   contact: {

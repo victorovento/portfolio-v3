@@ -13,7 +13,7 @@ export const el: Content = {
         'Έργα του Victor Vento: MyPetLogger, εγγενής εφαρμογή για κατοικίδια σε iOS και Android, Angular με SSR, στατικό site σε 15 γλώσσες, εργαλεία σε C#, Java, C++.',
       skills:
         'Τεχνολογίες του Victor Vento: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless microservices, NoSQL, SQL, Docker και GitHub Actions.',
-      links: 'Ο Victor Vento εκτός δουλειάς: οι πτήσεις του στο Flightradar24, τα παιχνίδια PC στο Steam και τα τρόπαια PlayStation στο PSNProfiles.',
+      links: 'Ο Victor Vento εκτός δουλειάς: πτήσεις στο Flightradar24, παιχνίδια PC στο Steam, τρόπαια PlayStation στο PSNProfiles και ταινίες στο IMDb.',
       contact: 'Επικοινωνήστε με τον Victor Vento, προγραμματιστή λογισμικού στο Μέλμπουρν της Φλόριντα, μέσω email, GitHub, LinkedIn και άλλων προφίλ. Βιογραφικό σε PDF.',
       notFound: 'Αυτή η σελίδα δεν υπάρχει στο victorvento.net. Επιστρέψτε στην αρχική σελίδα του Victor Vento, προγραμματιστή λογισμικού στη Φλόριντα.',
     },
@@ -43,7 +43,7 @@ export const el: Content = {
       experience: 'πού έχω δουλέψει.',
       projects: 'το MyPetLogger και άλλα πράγματα που έχω φτιάξει.',
       skills: 'γλώσσες, frameworks και εργαλεία.',
-      links: 'οι πτήσεις και τα παιχνίδια μου.',
+      links: 'οι πτήσεις, τα παιχνίδια και οι ταινίες μου.',
       contact: 'email και προφίλ.',
     },
     facts: 'Με μια ματιά',
@@ -203,6 +203,7 @@ export const el: Content = {
       'https://my.flightradar24.com/victorvento': 'Όλες οι πτήσεις μου, καταγεγραμμένες σε χάρτη.',
       'https://steamcommunity.com/id/victorvento/': 'Τα παιχνίδια PC που παίζω στο Steam.',
       'https://psnprofiles.com/victorvento': 'Τα παιχνίδια και τα τρόπαιά μου στο PlayStation.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Ταινίες και σειρές που έχω δει.',
     },
   },
   contact: {

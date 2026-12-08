@@ -16,7 +16,7 @@ export const he: Content = {
         'הפרויקטים של Victor Vento: ‏MyPetLogger, אפליקציית נייטיב לבריאות חיות מחמד ל־iOS ול־Android; אפליקציות ווב ב־Angular עם SSR; אתר סטטי ב־15 שפות; וכלים שולחניים ב־C#‎, ב־Java וב־C++‎.',
       skills:
         'הסטאק של Victor Vento: ‏Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, מיקרו־שירותים מסוג serverless, ‏NoSQL, SQL, Docker ו־GitHub Actions.',
-      links: 'Victor Vento מחוץ לעבודה: הטיסות שלו ב־Flightradar24, משחקי המחשב ב־Steam והגביעים ב־PlayStation דרך PSNProfiles.',
+      links: 'Victor Vento מחוץ לעבודה: טיסות ב־Flightradar24, משחקי מחשב ב־Steam, גביעי PlayStation ב־PSNProfiles וסרטים ב־IMDb.',
       contact: 'צרו קשר עם Victor Vento, מפתח תוכנה ממלבורן, פלורידה: אימייל, GitHub, LinkedIn ועוד.',
       notFound: 'הדף הזה לא קיים ב־victorvento.net.',
     },
@@ -46,7 +46,7 @@ export const he: Content = {
       experience: 'איפה עבדתי.',
       projects: 'MyPetLogger ודברים נוספים שבניתי.',
       skills: 'שפות, פריימוורקים וכלים.',
-      links: 'הטיסות והמשחקים שלי.',
+      links: 'הטיסות, המשחקים והסרטים שלי.',
       contact: 'אימייל ופרופילים.',
     },
     facts: 'בקצרה',
@@ -206,6 +206,7 @@ export const he: Content = {
       'https://my.flightradar24.com/victorvento': 'כל הטיסות שלי, מתועדות על מפה.',
       'https://steamcommunity.com/id/victorvento/': 'משחקי המחשב שאני משחק ב־Steam.',
       'https://psnprofiles.com/victorvento': 'המשחקים והגביעים שלי ב־PlayStation.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'סרטים וסדרות שראיתי.',
     },
   },
   contact: {

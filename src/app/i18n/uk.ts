@@ -16,7 +16,7 @@ export const uk: Content = {
         'Проєкти Victor Vento: MyPetLogger — нативний застосунок про здоров’я тварин для iOS і Android, Angular із SSR, сайт 15 мовами й десктопні програми.',
       skills:
         'Стек Victor Vento: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, serverless-мікросервіси, NoSQL, SQL, Docker і GitHub Actions.',
-      links: 'Victor Vento поза роботою: перельоти на Flightradar24, ігри для ПК у Steam і трофеї PlayStation на PSNProfiles.',
+      links: 'Victor Vento поза роботою: перельоти на Flightradar24, ігри для ПК у Steam, трофеї PlayStation на PSNProfiles і фільми на IMDb.',
       contact: 'Як зв’язатися з Victor Vento, розробником із Мелборна (Флорида): електронна пошта, GitHub, LinkedIn та інші профілі. Резюме у PDF.',
       notFound: 'Такої сторінки на victorvento.net немає. Перейдіть на головну сторінку сайту Victor Vento, розробника з Мелборна (Флорида), з проєктами та досвідом.',
     },
@@ -46,7 +46,7 @@ export const uk: Content = {
       experience: 'де я працював.',
       projects: 'MyPetLogger та інші мої розробки.',
       skills: 'мови, фреймворки й інструменти.',
-      links: 'мої перельоти та ігри.',
+      links: 'мої перельоти, ігри та фільми.',
       contact: 'пошта й профілі.',
     },
     facts: 'Коротко',
@@ -206,6 +206,7 @@ export const uk: Content = {
       'https://my.flightradar24.com/victorvento': 'Усі мої перельоти на мапі.',
       'https://steamcommunity.com/id/victorvento/': 'Ігри для ПК, у які я граю в Steam.',
       'https://psnprofiles.com/victorvento': 'Мої ігри та трофеї PlayStation.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Фільми й серіали, які я переглянув.',
     },
   },
   contact: {

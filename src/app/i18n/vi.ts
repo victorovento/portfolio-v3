@@ -13,7 +13,7 @@ export const vi: Content = {
         'Dự án của Victor Vento: MyPetLogger, app native theo dõi sức khỏe thú cưng cho iOS và Android; web Angular SSR; trang web 15 ngôn ngữ; công cụ C#, Java, C++.',
       skills:
         'Công nghệ Victor Vento sử dụng: Angular, TypeScript, RxJS, Node.js, Google Cloud, Swift, Kotlin, microservice serverless, NoSQL, SQL, Docker và GitHub Actions.',
-      links: 'Victor Vento ngoài giờ làm việc: các chuyến bay trên Flightradar24, game PC trên Steam và cúp PlayStation trên PSNProfiles.',
+      links: 'Victor Vento ngoài giờ làm việc: chuyến bay trên Flightradar24, game PC trên Steam, cúp PlayStation trên PSNProfiles và phim trên IMDb.',
       contact:
         'Liên hệ với Victor Vento, lập trình viên phần mềm tại Melbourne, Florida, qua email, GitHub, LinkedIn và các trang khác. Mọi email đều được đọc.',
       notFound:
@@ -45,7 +45,7 @@ export const vi: Content = {
       experience: 'những nơi tôi đã làm việc.',
       projects: 'MyPetLogger và những thứ khác tôi đã làm.',
       skills: 'ngôn ngữ lập trình, framework và công cụ.',
-      links: 'các chuyến bay và game của tôi.',
+      links: 'chuyến bay, game và phim của tôi.',
       contact: 'email và hồ sơ trực tuyến.',
     },
     facts: 'Thông tin',
@@ -205,6 +205,7 @@ export const vi: Content = {
       'https://my.flightradar24.com/victorvento': 'Tất cả các chuyến bay của tôi, ghi lại trên bản đồ.',
       'https://steamcommunity.com/id/victorvento/': 'Những game PC tôi chơi trên Steam.',
       'https://psnprofiles.com/victorvento': 'Game và cúp PlayStation của tôi.',
+      'https://www.imdb.com/user/p.mwhtjf36uta2lxbdggx6yiv7a4/': 'Những phim và series tôi đã xem.',
     },
   },
   contact: {
