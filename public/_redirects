@@ -1,0 +1,14 @@
+# Netlify redirects. Files that exist are always served first.
+
+# /zn and /jp aren't language codes; the real ones are /zh and /ja.
+/zn      /zh/        301
+/zn/*    /zh/:splat  301
+/jp      /ja/        301
+/jp/*    /ja/:splat  301
+
+# Unknown URLs get the "page not found" page in their own language.
+/es/*    /es/404/index.html  404
+/fr/*    /fr/404/index.html  404
+/de/*    /de/404/index.html  404
+/zh/*    /zh/404/index.html  404
+/ja/*    /ja/404/index.html  404

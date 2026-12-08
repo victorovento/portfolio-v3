@@ -1,76 +1,49 @@
 import { Routes } from '@angular/router';
+import { CONTENT } from './i18n/content';
+import { setLang } from './i18n/i18n.service';
+import { Lang, LANGS } from './i18n/langs';
+import { PageId } from './i18n/types';
 import { SeoData } from './seo';
 
-const t = (page: string) => `${page} | Victor Vento`;
-const seo = (data: SeoData) => data;
+const PAGES: { id: PageId; path: string; load: () => Promise<any> }[] = [
+  { id: 'home', path: '', load: () => import('./pages/home.page').then((m) => m.HomePage) },
+  { id: 'experience', path: 'experience', load: () => import('./pages/experience.page').then((m) => m.ExperiencePage) },
+  { id: 'projects', path: 'projects', load: () => import('./pages/projects.page').then((m) => m.ProjectsPage) },
+  { id: 'skills', path: 'skills', load: () => import('./pages/skills.page').then((m) => m.SkillsPage) },
+  { id: 'travel', path: 'travel', load: () => import('./pages/travel.page').then((m) => m.TravelPage) },
+  { id: 'links', path: 'links', load: () => import('./pages/links.page').then((m) => m.LinksPage) },
+  { id: 'contact', path: 'contact', load: () => import('./pages/contact.page').then((m) => m.ContactPage) },
+];
+
+const notFound = () => import('./pages/not-found.page').then((m) => m.NotFoundPage);
+
+/** The same pages for every language; English at the root, others under /<lang>. */
+function pagesFor(lang: Lang): Routes {
+  const c = CONTENT[lang];
+  const seo = (data: SeoData) => data;
+  const notFoundRoute = {
+    title: `${c.notFound.title} | Victor Vento`,
+    data: seo({ lang, path: null, description: c.meta.descriptions.notFound, noindex: true }),
+    loadComponent: notFound,
+  };
+  return [
+    ...PAGES.map((p) => ({
+      path: p.path,
+      title: p.id === 'home' ? c.meta.homeTitle : `${c.nav[p.id]} | Victor Vento`,
+      data: seo({ lang, path: '/' + p.path, description: c.meta.descriptions[p.id] }),
+      loadComponent: p.load,
+    })),
+    // Prerendered to <lang>/404/index.html; Netlify serves it for unknown URLs (see public/_redirects).
+    { path: '404', ...notFoundRoute },
+    { path: '**', ...notFoundRoute },
+  ];
+}
 
 export const routes: Routes = [
-  {
-    path: '',
-    title: 'Victor Vento | Software Developer',
-    loadComponent: () => import('./pages/home.page').then((m) => m.HomePage),
-  },
-  {
-    path: 'experience',
-    title: t('Experience'),
-    data: seo({
-      description:
-        'Work experience of Victor Vento: serverless microservices on Google Cloud, Angular SSR apps, Stripe payments and CI/CD pipelines, from WELS Systems Foundation to freelance work.',
-    }),
-    loadComponent: () => import('./pages/experience.page').then((m) => m.ExperiencePage),
-  },
-  {
-    path: 'projects',
-    title: t('Projects'),
-    data: seo({
-      description:
-        'Projects by Victor Vento: MyPetLogger, a native iOS and Android pet health app; Angular SSR web apps; a 15-language static site; and desktop tools in C#, Java and C++.',
-    }),
-    loadComponent: () => import('./pages/projects.page').then((m) => m.ProjectsPage),
-  },
-  {
-    path: 'skills',
-    title: t('Skills'),
-    data: seo({
-      description:
-        "Victor Vento's tech stack: Angular, TypeScript, RxJS, Node.js, Google Cloud, serverless microservices, NoSQL, SQL, Docker and GitHub Actions.",
-    }),
-    loadComponent: () => import('./pages/skills.page').then((m) => m.SkillsPage),
-  },
-  {
-    path: 'travel',
-    title: t('Travel'),
-    data: seo({
-      description:
-        'Every place Victor Vento has been: 41 US states plus DC, Mexico, Canada, Central America and the Caribbean.',
-    }),
-    loadComponent: () => import('./pages/travel.page').then((m) => m.TravelPage),
-  },
-  {
-    path: 'links',
-    title: t('Links'),
-    data: seo({ description: "Websites Victor Vento recommends: personal sites, communities and tools." }),
-    loadComponent: () => import('./pages/links.page').then((m) => m.LinksPage),
-  },
-  {
-    path: 'contact',
-    title: t('Contact'),
-    data: seo({
-      description: 'Get in touch with Victor Vento, software developer in Melbourne, FL: email, GitHub, LinkedIn and more.',
-    }),
-    loadComponent: () => import('./pages/contact.page').then((m) => m.ContactPage),
-  },
-  // Prerendered to /404/index.html and copied to /404.html after the build.
-  {
-    path: '404',
-    title: t('404'),
-    data: seo({ noindex: true }),
-    loadComponent: () => import('./pages/not-found.page').then((m) => m.NotFoundPage),
-  },
-  {
-    path: '**',
-    title: t('404'),
-    data: seo({ noindex: true }),
-    loadComponent: () => import('./pages/not-found.page').then((m) => m.NotFoundPage),
-  },
+  ...LANGS.filter((l) => l !== 'en').map((lang) => ({
+    path: lang,
+    canActivate: [setLang(lang)],
+    children: pagesFor(lang),
+  })),
+  { path: '', canActivate: [setLang('en')], children: pagesFor('en') },
 ];

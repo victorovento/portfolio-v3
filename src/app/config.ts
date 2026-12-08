@@ -1,133 +1,39 @@
+import { JobId, ProjectId } from './i18n/types';
+
+// Facts and URLs that are the same in every language. All visible text lives in
+// src/app/i18n/<lang>.ts.
+
 // ─── Personal Info ────────────────────────────────────────────────────────────
 export const personal = {
   name: 'Victor Vento',
-  role: 'Software Developer',
   email: 'contact@victorvento.net',
-  location: 'Melbourne, FL',
-  availability: 'Full-time and freelance roles',
-  bio: [
-    "I'm Victor Vento, a software developer in Melbourne, Florida.",
-    'At WELS Systems Foundation I build PreK.Club: the Angular front end, the Node.js services behind it on Google Cloud, and the Stripe payments in between.',
-    'On the side, I co-founded MyPetLogger, a pet health app for iPhone and Android that keeps everything on your phone.',
-    'Before that I freelanced, and before that I was an intern at ETECSA, the phone company in Cuba, where I was born.',
-  ],
   github: 'https://github.com/victorovento',
   linkedin: 'https://www.linkedin.com/in/vvento',
   instagram: 'https://www.instagram.com/victorovento',
-    cvPath: 'assets/Resume.pdf',
+  cvPath: '/assets/Resume.pdf',
 };
 
 // ─── Experience ───────────────────────────────────────────────────────────────
+// Newest first. Dates are year-month; `end: null` means "present".
 export interface Experience {
-  company: string;
-  role: string;
-  city: string;
-  startDate: string;
-  endDate: string;
-  description: string;
+  id: JobId;
+  start: string;
+  end: string | null;
 }
 
 export const experiences: Experience[] = [
-  {
-    company: 'WELS Systems Foundation',
-    role: 'Software Developer',
-    city: 'Miami, FL',
-    startDate: 'Jan 2024',
-    endDate: 'Present',
-    description:
-      'Architected and deployed serverless microservices on Google Cloud for the PreK.Club platform, optimizing NoSQL database performance and scalability. Developed high-performance Angular applications using Server-Side Rendering (SSR) to achieve excellence in SEO metrics and Core Web Vitals. Engineered secure payment workflows via Stripe API and webhooks using TypeScript. Streamlined development lifecycles by implementing automated CI/CD pipelines with GitHub Actions and Azure Pipelines.',
-  },
-  {
-    company: 'Freelance',
-    role: 'Freelance Software Developer',
-    city: 'Miami, FL',
-    startDate: 'Sep 2023',
-    endDate: 'Jan 2024',
-    description:
-      'Delivered custom full-stack solutions for diverse clients, focusing on responsive web applications and performance optimization. Leveraged TypeScript, Angular, and Node.js to build scalable MVPs and integrated third-party APIs for enhanced functionality. Managed the complete software development lifecycle, including UI/UX design, cloud deployment on GCP/AWS, and technical consulting to align software architecture with business goals.',
-  },
-  {
-    company: 'ETECSA',
-    role: 'Software Developer Intern',
-    city: 'Pinar del Rio, Cuba',
-    startDate: 'Dec 2022',
-    endDate: 'Jun 2023',
-    description:
-      'Engineered a full-stack landline repair management system using Node.js and MongoDB, significantly streamlining internal workflows and improving customer service efficiency. Developed custom automation scripts to optimize workforce allocation, generating real-time deployment lists for network repair teams across Pinar del Rio. Focused on database performance and process automation to modernize legacy telecommunications maintenance operations.',
-  },
-];
-
-// ─── Skills ───────────────────────────────────────────────────────────────────
-export interface SkillGroup {
-  category: string;
-  skills: string[];
-}
-
-export const skillGroups: SkillGroup[] = [
-  {
-    category: 'Frontend',
-    skills: [
-      'Angular',
-      'TypeScript',
-      'JavaScript (ES6+)',
-      'SSR (Server-Side Rendering)',
-      'RxJS',
-      'HTML5 / CSS3',
-      'SCSS / Bootstrap',
-      'Material Design',
-    ],
-  },
-  {
-    category: 'Mobile',
-    skills: ['Swift', 'SwiftUI', 'Kotlin', 'Jetpack Compose', 'iOS', 'Android', 'Offline-first apps'],
-  },
-  {
-    category: 'Backend & Cloud',
-    skills: [
-      'Node.js',
-      'Google Cloud Platform (GCP)',
-      'Serverless Architecture',
-      'Microservices',
-      'RESTful APIs',
-      'Stripe Integration / Webhooks',
-    ],
-  },
-  {
-    category: 'Database & DevOps',
-    skills: [
-      'NoSQL (MongoDB / Firestore)',
-      'SQL',
-      'GitHub Actions',
-      'Azure Pipelines',
-      'Git / GitHub',
-      'YAML',
-      'Docker',
-      'Linux',
-    ],
-  },
-  {
-    category: 'Software Engineering',
-    skills: [
-      'SEO Optimization',
-      'Core Web Vitals',
-      'CI/CD Workflows',
-      'Agile / Scrum',
-      'Unit Testing',
-      'Problem Solving',
-    ],
-  },
+  { id: 'wels', start: '2024-01', end: null },
+  { id: 'freelance', start: '2023-09', end: '2024-01' },
+  { id: 'etecsa', start: '2022-12', end: '2023-06' },
 ];
 
 // ─── Projects ─────────────────────────────────────────────────────────────────
 export interface Project {
-  name: string;
-  description: string;
-  /** Short, concrete bullets: what you built and how. */
-  highlights?: string[];
+  id: ProjectId;
   tech: string[];
   url?: string;
-  /** Text for the `url` link; defaults to "Website". */
-  urlLabel?: string;
+  /** Show the `url` link as "App Store" instead of "Website". */
+  appStore?: boolean;
   repo?: string;
   year?: string;
   status: 'live' | 'wip' | 'archived';
@@ -136,59 +42,30 @@ export interface Project {
 // Strongest first. All but MyPetLogger are public repos on github.com/victorovento.
 export const projects: Project[] = [
   {
-    name: 'MyPetLogger',
-    description:
-      'A private, offline-first pet health journal for iOS and Android, published by LC&V Systems LLC, where I am co-founder and lead developer. One timeline per pet for vet visits, vaccinations, medications, weight, walks, feeding and documents, all stored on the device with no accounts and no tracking.',
-    highlights: [
-      'Native apps: Swift and SwiftUI on iOS, Kotlin and Jetpack Compose on Android',
-      'Offline-first design: every record lives on the device, with no sign-up and no analytics',
-      'Covers medical records, medication reminders, weight charts, GPS-tracked walks, care schedules and documents',
-      'Released on the App Store in April 2026',
-    ],
+    id: 'mypetlogger',
     tech: ['Swift', 'SwiftUI', 'Kotlin', 'Jetpack Compose', 'iOS', 'Android'],
     url: 'https://apps.apple.com/us/app/mypetlogger/id6762658663',
-    urlLabel: 'App Store',
+    appStore: true,
     year: '2026',
     status: 'live',
   },
   {
-    name: 'victorvento.net',
-    description:
-      'This site: a plain, text-first personal site. Angular 21 with standalone components and signals, prerendered to static HTML at build time and served from Netlify.',
-    highlights: [
-      'Every route is prerendered, so pages load as plain HTML and are fully indexable by search engines',
-      'Per-page titles, descriptions, canonical URLs and structured data; sitemap generated after each build',
-      'One stylesheet under 60 lines, system fonts only, no third-party scripts',
-    ],
-    tech: ['Angular 21', 'TypeScript', 'SSR', 'Netlify'],
+    id: 'victorvento',
+    tech: ['Angular 21', 'TypeScript', 'SSR', 'i18n', 'Netlify'],
     url: 'https://victorvento.net',
     repo: 'https://github.com/victorovento/portfolio-v3',
     year: '2026',
     status: 'live',
   },
   {
-    name: 'Developer Website Ideas',
-    description:
-      'An open-source, community-driven gallery of 240+ developer portfolios. Anyone can add their site with a one-line pull request; the app is Angular with server-side rendering for speed and SEO.',
-    highlights: [
-      'GitHub Actions validate every pull request (field format, https-only URLs, duplicate detection) and run the unit test suite',
-      'Searchable, filterable UI built from standalone Angular components',
-      'Content lives in a single Markdown file, so the whole site ships without a database',
-    ],
+    id: 'devideas',
     tech: ['Angular', 'SSR', 'TypeScript', 'GitHub Actions', 'Netlify'],
     repo: 'https://github.com/victorovento/developer-website-ideas',
     year: '2026',
     status: 'live',
   },
   {
-    name: 'MyPetLogger Website',
-    description:
-      'Marketing site for MyPetLogger, a privacy-first pet journal app for iOS and Android. Framework-free HTML, CSS and JavaScript, localized into 15 languages by a custom Python site generator.',
-    highlights: [
-      'Python build script generates every page for each locale, including right-to-left Arabic',
-      'Per-locale Open Graph metadata, sitemap and robots.txt for international SEO',
-      'Deployed to Netlify with custom security headers and redirects',
-    ],
+    id: 'mypetloggerWeb',
     tech: ['HTML', 'CSS', 'JavaScript', 'Python', 'i18n', 'Netlify'],
     url: 'https://mypetlogger.com',
     repo: 'https://github.com/victorovento/mypetlogger-website',
@@ -196,39 +73,20 @@ export const projects: Project[] = [
     status: 'live',
   },
   {
-    name: 'Airport Management System',
-    description:
-      'Desktop application for day-to-day airport operations: scheduling flights, selling tickets, managing passengers and reporting revenue. Built with C# WinForms on .NET and a SQLite database.',
-    highlights: [
-      'Implemented a generic linked list (ILista<E>) from scratch as the in-memory data layer',
-      'Revenue reports per flight and per date range, with inline form validation',
-      'Shipped as versioned releases with a documented changelog',
-    ],
+    id: 'airport',
     tech: ['C#', '.NET', 'WinForms', 'SQLite'],
     repo: 'https://github.com/victorovento/airport-control',
     year: '2019',
     status: 'archived',
   },
   {
-    name: 'Karnaugh Map Solver',
-    description:
-      'Desktop tool that simplifies Boolean functions: fill in a 2-, 3- or 4-variable Karnaugh map and it returns the minimized expression. Java with a Swing interface.',
-    highlights: [
-      'Grouping algorithm looks for the largest valid groups first (16, 8, 4, then 2 cells) to produce the simplest expression',
-      'Separate solver per map size behind a single interactive GUI',
-    ],
+    id: 'karnaugh',
     tech: ['Java', 'Swing', 'Algorithms'],
     repo: 'https://github.com/victorovento/Karnaugh-map-solver',
     status: 'archived',
   },
   {
-    name: 'Statistical Variables Calculator',
-    description:
-      'Command-line tool that turns raw data into grouped frequency tables and computes measures of central tendency (mean, median, mode) and dispersion. A C++ university team project.',
-    highlights: [
-      'Handles discrete and continuous variables, with absolute, relative and cumulative frequencies',
-      'Frequency table stored in a hand-written doubly linked list',
-    ],
+    id: 'statistics',
     tech: ['C++', 'Data structures', 'Statistics'],
     repo: 'https://github.com/victorovento/statistical-variables-calculator',
     status: 'archived',
@@ -236,18 +94,13 @@ export const projects: Project[] = [
 ];
 
 // ─── Cool links ───────────────────────────────────────────────────────────────
-export interface CoolLink {
-  name: string;
-  url: string;
-  description: string;
-}
-
-export const coolLinks: CoolLink[] = [
-  { name: 'dimden.dev', url: 'https://dimden.dev/', description: 'The personal site that inspired an earlier version of this one.' },
-  { name: 'Neocities', url: 'https://neocities.org/', description: 'Free hosting for the personal web. Keeping the old internet alive.' },
-  { name: '32-Bit Cafe', url: 'https://32bit.cafe/', description: 'A community of personal website enthusiasts.' },
-  { name: 'Angular', url: 'https://angular.dev/', description: 'The framework this site is built with.' },
-  { name: 'Hacker News', url: 'https://news.ycombinator.com/', description: 'My daily dose of tech news.' },
+// Descriptions are in the language files, keyed by URL.
+export const coolLinks = [
+  { name: 'dimden.dev', url: 'https://dimden.dev/' },
+  { name: 'Neocities', url: 'https://neocities.org/' },
+  { name: '32-Bit Cafe', url: 'https://32bit.cafe/' },
+  { name: 'Angular', url: 'https://angular.dev/' },
+  { name: 'Hacker News', url: 'https://news.ycombinator.com/' },
 ];
 
 // ─── Socials (contact page) ───────────────────────────────────────────────────
@@ -288,6 +141,7 @@ export const travel = {
     { region: 'Nuevo León', cities: ['Monterrey'] },
     { region: 'Tamaulipas', cities: ['Reynosa'] },
   ] as Place[],
-  // Visited as a whole.
-  countries: ['Cuba', 'Guatemala', 'Honduras', 'Nicaragua', 'Puerto Rico'],
+  // Visited as a whole, as ISO 3166 codes (named per language by Intl.DisplayNames).
+  // PR (Puerto Rico) is a US territory, so it isn't counted as a country.
+  countries: ['CU', 'GT', 'HN', 'NI', 'PR'],
 };

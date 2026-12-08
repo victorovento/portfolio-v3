@@ -1,8 +1,8 @@
 <header>
-  <p><a routerLink="/">{{ name }}</a></p>
-  <nav aria-label="Main">
-    @for (item of nav; track item.path) {
-      <a [routerLink]="item.path" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive>{{ item.label }}</a>
+  <p><a [routerLink]="i18n.link('/')">{{ name }}</a></p>
+  <nav [attr.aria-label]="t().navLabel">
+    @for (item of nav; track item) {
+      <a [routerLink]="i18n.link(item.path)" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive>{{ t().nav[item.id] }}</a>
     }
   </nav>
 </header>
@@ -13,5 +13,14 @@
 
 <footer>
   <hr />
+  <nav [attr.aria-label]="t().languagesLabel">
+    @for (l of langs; track l) {
+      @if (l === i18n.lang()) {
+        <b [attr.lang]="info[l].tag">{{ info[l].name }}</b>
+      } @else {
+        <a [routerLink]="localPath(l, i18n.page())" [attr.hreflang]="info[l].tag" [attr.lang]="info[l].tag">{{ info[l].name }}</a>
+      }
+    }
+  </nav>
   <p>© {{ year }} {{ name }} · <a [href]="'mailto:' + email">{{ email }}</a></p>
 </footer>

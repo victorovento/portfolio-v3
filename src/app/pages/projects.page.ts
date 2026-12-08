@@ -1,37 +1,42 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { personal, projects } from '../config';
+import { I18n } from '../i18n/i18n.service';
 
 @Component({
   selector: 'app-projects-page',
   template: `
-    <h1>Projects</h1>
-    <p>
-      From production websites to the university projects where it all started.
-      Everything except MyPetLogger is open source on <a [href]="github">GitHub</a>.
-    </p>
+    @let c = t().projects;
+    <h1>{{ t().nav.projects }}</h1>
+    <p>{{ c.introBefore }}<a [href]="github">{{ c.githubLinkText }}</a>{{ c.introAfter }}</p>
 
-    @for (p of projects; track p.name) {
-      <h2>{{ p.name }}</h2>
+    @for (p of projects; track p.id) {
+      @let item = c.items[p.id];
+      <h2>{{ item.name }}</h2>
       <p class="meta">
-        @if (p.year) { {{ p.year }} · }{{ p.status }} · {{ p.tech.join(', ') }}
+        @if (p.year) { {{ p.year }} · }{{ c.status[p.status] }} · {{ tech(p.tech) }}
       </p>
-      <p>{{ p.description }}</p>
-      @if (p.highlights?.length) {
-        <ul>
-          @for (h of p.highlights; track h) {
-            <li>{{ h }}</li>
-          }
-        </ul>
-      }
+      <p>{{ item.description }}</p>
+      <ul>
+        @for (h of item.highlights; track h) {
+          <li>{{ h }}</li>
+        }
+      </ul>
       <p>
-        @if (p.url) { <a [href]="p.url">{{ p.urlLabel ?? 'Website' }}</a> }
+        @if (p.url) { <a [href]="p.url">{{ p.appStore ? c.appStore : c.website }}</a> }
         @if (p.url && p.repo) { · }
-        @if (p.repo) { <a [href]="p.repo">Source</a> }
+        @if (p.repo) { <a [href]="p.repo">{{ c.source }}</a> }
       </p>
     }
   `,
 })
 export class ProjectsPage {
+  readonly i18n = inject(I18n);
+  readonly t = this.i18n.t;
   readonly projects = projects;
   readonly github = personal.github;
+
+  tech(tags: string[]) {
+    const terms: Record<string, string> = this.t().projects.terms;
+    return tags.map((tag) => terms[tag] ?? tag).join(', ');
+  }
 }

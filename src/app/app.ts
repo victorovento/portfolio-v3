@@ -1,6 +1,9 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { personal } from './config';
+import { I18n } from './i18n/i18n.service';
+import { LANG_INFO, LANGS, localPath } from './i18n/langs';
+import { PageId } from './i18n/types';
 
 @Component({
   selector: 'app-root',
@@ -8,17 +11,22 @@ import { personal } from './config';
   templateUrl: './app.html',
 })
 export class App {
+  readonly i18n = inject(I18n);
+  readonly t = this.i18n.t;
   readonly name = personal.name;
   readonly email = personal.email;
   readonly year = new Date().getFullYear();
+  readonly langs = LANGS;
+  readonly info = LANG_INFO;
+  readonly localPath = localPath;
 
-  readonly nav = [
-    { path: '/', label: 'Home' },
-    { path: '/experience', label: 'Experience' },
-    { path: '/projects', label: 'Projects' },
-    { path: '/skills', label: 'Skills' },
-    { path: '/travel', label: 'Travel' },
-    { path: '/links', label: 'Links' },
-    { path: '/contact', label: 'Contact' },
+  readonly nav: { id: PageId; path: string }[] = [
+    { id: 'home', path: '/' },
+    { id: 'experience', path: '/experience' },
+    { id: 'projects', path: '/projects' },
+    { id: 'skills', path: '/skills' },
+    { id: 'travel', path: '/travel' },
+    { id: 'links', path: '/links' },
+    { id: 'contact', path: '/contact' },
   ];
 }
