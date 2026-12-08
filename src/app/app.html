@@ -1,5 +1,4 @@
 <header>
-  <p><a [routerLink]="i18n.link('/')">{{ name }}</a></p>
   <nav [attr.aria-label]="t().navLabel">
     @for (item of nav; track item) {
       <a [routerLink]="i18n.link(item.path)" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive>{{ t().nav[item.id] }}</a>
