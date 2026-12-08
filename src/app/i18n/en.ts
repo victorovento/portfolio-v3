@@ -34,7 +34,7 @@ export const en: Content = {
 
   home: {
     bio: [
-      "I'm Victor Vento, a software developer in Melbourne, Florida.",
+      "I'm Victor, a software developer in Melbourne, Florida.",
       'At WELS Systems Foundation I build PreK.Club: the Angular front end, the Node.js services behind it on Google Cloud, and the Stripe payments in between.',
       'On the side, I co-founded MyPetLogger, a pet health app for iPhone and Android that keeps everything on your phone.',
       'Before that I freelanced, and before that I was an intern at ETECSA, the phone company in Cuba, where I was born.',

@@ -34,7 +34,7 @@ export const ja: Content = {
 
   home: {
     bio: [
-      'Victor Vento（ビクター・ベント）です。フロリダ州メルボルンでソフトウェアエンジニアをしています。',
+      'Victor（ビクター）です。フロリダ州メルボルンでソフトウェアエンジニアをしています。',
       'WELS Systems FoundationでPreK.Clubの開発を担当しています。Angularのフロントエンドから、それを支えるGoogle Cloud上のNode.jsのサービス、その間をつなぐStripeの決済まで手がけています。',
       '仕事とは別に、MyPetLoggerを共同で立ち上げました。iPhoneとAndroid向けのペットの健康管理アプリで、データはすべてスマートフォンの中に保存されます。',
       'その前はフリーランスとして働き、さらにその前は、生まれ故郷キューバの電話会社ETECSAでインターンをしていました。',

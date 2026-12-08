@@ -36,7 +36,7 @@ export const zh: Content = {
 
   home: {
     bio: [
-      '我是 Victor Vento，一名软件开发工程师，住在佛罗里达州的墨尔本。',
+      '我是 Victor，一名软件开发工程师，住在佛罗里达州的墨尔本。',
       '我在 WELS Systems Foundation 负责开发 PreK.Club：Angular 前端、跑在 Google Cloud 上的 Node.js 后端服务，还有连接两者的 Stripe 支付。',
       '工作之余，我联合创办了 MyPetLogger，一款 iPhone 和 Android 上的宠物健康 App，所有数据都只存在你自己的手机里。',
       '在这之前我做过自由职业；再往前，我在古巴电信公司 ETECSA 实习。古巴是我出生的地方。',
