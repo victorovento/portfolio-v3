@@ -263,8 +263,6 @@ export const socials: Social[] = [
   { name: 'Instagram', handle: '@victorovento', url: 'https://www.instagram.com/victorovento' },
   { name: 'X', handle: '@victorovento', url: 'https://x.com/victorovento' },
   { name: 'Facebook', handle: 'Victor Vento', url: 'https://www.facebook.com/profile.php?id=61579601784245' },
-  { name: 'Reddit', handle: 'u/Impossible_Duty_3509', url: 'https://www.reddit.com/user/Impossible_Duty_3509/' },
-  { name: 'Discord', handle: 'victor_vento' },
 ];
 
 // ─── Travel (travel page) ─────────────────────────────────────────────────
