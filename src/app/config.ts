@@ -93,14 +93,12 @@ export const projects: Project[] = [
   },
 ];
 
-// ─── Cool links ───────────────────────────────────────────────────────────────
+// ─── Links ────────────────────────────────────────────────────────────────────
 // Descriptions are in the language files, keyed by URL.
 export const coolLinks = [
-  { name: 'dimden.dev', url: 'https://dimden.dev/' },
-  { name: 'Neocities', url: 'https://neocities.org/' },
-  { name: '32-Bit Cafe', url: 'https://32bit.cafe/' },
-  { name: 'Angular', url: 'https://angular.dev/' },
-  { name: 'Hacker News', url: 'https://news.ycombinator.com/' },
+  { name: 'Flightradar24', url: 'https://my.flightradar24.com/victorvento' },
+  { name: 'Steam', url: 'https://steamcommunity.com/id/victorvento/' },
+  { name: 'PSNProfiles', url: 'https://psnprofiles.com/victorvento' },
 ];
 
 // ─── Socials (contact page) ───────────────────────────────────────────────────
@@ -116,32 +114,3 @@ export const socials: Social[] = [
   { name: 'X', handle: '@victorovento', url: 'https://x.com/victorovento' },
   { name: 'Facebook', handle: 'Victor Vento', url: 'https://www.facebook.com/profile.php?id=61579601784245' },
 ];
-
-// ─── Travel (travel page) ─────────────────────────────────────────────────
-export interface Place {
-  region: string;
-  cities?: string[];
-}
-
-export const travel = {
-  usStates: [
-    'Texas', 'Florida', 'Georgia', 'Maryland', 'Virginia', 'West Virginia', 'Pennsylvania',
-    'North Carolina', 'New Jersey', 'Delaware', 'New York', 'Connecticut', 'South Carolina',
-    'Alabama', 'Mississippi', 'Louisiana', 'Oklahoma', 'Tennessee', 'Kentucky', 'Massachusetts',
-    'New Hampshire', 'Maine', 'Rhode Island', 'Vermont', 'Minnesota', 'Wisconsin', 'Indiana',
-    'Illinois', 'Missouri', 'Kansas', 'Colorado', 'New Mexico', 'Arkansas', 'Nevada', 'Arizona',
-    'California', 'Oregon', 'Washington', 'Idaho', 'Montana', 'Utah', 'District of Columbia',
-  ],
-  canada: [{ region: 'Ontario' }] as Place[],
-  mexico: [
-    { region: 'Quintana Roo', cities: ['Cancún'] },
-    { region: 'Chiapas', cities: ['Tapachula'] },
-    { region: 'Oaxaca', cities: ['Oaxaca'] },
-    { region: 'Ciudad de México', cities: ['Mexico City'] },
-    { region: 'Nuevo León', cities: ['Monterrey'] },
-    { region: 'Tamaulipas', cities: ['Reynosa'] },
-  ] as Place[],
-  // Visited as a whole, as ISO 3166 codes (named per language by Intl.DisplayNames).
-  // PR (Puerto Rico) is a US territory, so it isn't counted as a country.
-  countries: ['CU', 'GT', 'HN', 'NI', 'PR'],
-};

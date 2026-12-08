@@ -4,7 +4,7 @@
  * technologies stay as they are. Functions are used where a sentence contains
  * numbers or other values, so each language can order the words naturally.
  */
-export type PageId = 'home' | 'experience' | 'projects' | 'skills' | 'travel' | 'links' | 'contact';
+export type PageId = 'home' | 'experience' | 'projects' | 'skills' | 'links' | 'contact';
 export type JobId = 'wels' | 'freelance' | 'etecsa';
 export type ProjectId =
   | 'mypetlogger'
@@ -80,22 +80,6 @@ export interface Content {
     groups: { category: string; skills: string[] }[];
   };
 
-  travel: {
-    intro: string;
-    summary: (n: { countries: number; usStates: number; mxStates: number; caProvinces: number }) => string;
-    unitedStates: string;
-    mexico: string;
-    canada: string;
-    caribbean: string;
-    /** "Region (City)" for Mexican states with a city listed. */
-    withCities: (region: string, cities: string) => string;
-    /**
-     * Localized names for the US states, Mexican states, Canadian provinces and
-     * cities in config.ts, keyed by their English/config name. Missing keys fall
-     * back to the key itself. Countries are named by Intl.DisplayNames.
-     */
-    places: Record<string, string>;
-  };
 
   links: {
     intro: string;

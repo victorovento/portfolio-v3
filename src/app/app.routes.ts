@@ -9,7 +9,6 @@ const PAGES: { id: PageId; path: string; load: () => Promise<any> }[] = [
   { id: 'experience', path: 'experience', load: () => import('./pages/experience.page').then((m) => m.ExperiencePage) },
   { id: 'projects', path: 'projects', load: () => import('./pages/projects.page').then((m) => m.ProjectsPage) },
   { id: 'skills', path: 'skills', load: () => import('./pages/skills.page').then((m) => m.SkillsPage) },
-  { id: 'travel', path: 'travel', load: () => import('./pages/travel.page').then((m) => m.TravelPage) },
   { id: 'links', path: 'links', load: () => import('./pages/links.page').then((m) => m.LinksPage) },
   { id: 'contact', path: 'contact', load: () => import('./pages/contact.page').then((m) => m.ContactPage) },
 ];

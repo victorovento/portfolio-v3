@@ -35,5 +35,5 @@ export class HomePage {
   readonly i18n = inject(I18n);
   readonly t = this.i18n.t;
   readonly personal = personal;
-  readonly pages: Exclude<PageId, 'home'>[] = ['experience', 'projects', 'skills', 'travel', 'links', 'contact'];
+  readonly pages: Exclude<PageId, 'home'>[] = ['experience', 'projects', 'skills', 'links', 'contact'];
 }

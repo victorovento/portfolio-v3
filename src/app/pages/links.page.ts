@@ -10,7 +10,7 @@ import { I18n } from '../i18n/i18n.service';
 
     <ul>
       @for (l of coolLinks; track l.url) {
-        <li><a [href]="l.url">{{ l.name }}</a>{{ t().punct.colon }}{{ t().links.items[l.url] }}</li>
+        <li><a [href]="l.url" rel="me">{{ l.name }}</a>{{ t().punct.colon }}{{ t().links.items[l.url] }}</li>
       }
     </ul>
   `,

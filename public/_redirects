@@ -6,4 +6,10 @@
 /jp      /ja/        301
 /jp/*    /ja/:splat  301
 
+# The travel page was removed.
+/travel        /          301
+/travel/       /          301
+/:lang/travel  /:lang/    301
+/:lang/travel/ /:lang/    301
+
 # Per-language 404 rules are appended by scripts/postbuild.mjs.

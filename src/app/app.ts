@@ -29,7 +29,6 @@ export class App {
     { id: 'experience', path: '/experience' },
     { id: 'projects', path: '/projects' },
     { id: 'skills', path: '/skills' },
-    { id: 'travel', path: '/travel' },
     { id: 'links', path: '/links' },
     { id: 'contact', path: '/contact' },
   ];

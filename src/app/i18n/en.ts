@@ -13,8 +13,7 @@ export const en: Content = {
         'Projects by Victor Vento: MyPetLogger, a native iOS and Android pet health app; Angular SSR web apps; a 15-language static site; and desktop tools in C#, Java and C++.',
       skills:
         "Victor Vento's tech stack: Angular, TypeScript, Node.js, Google Cloud, Swift, Kotlin, LLM APIs, AI agents, prompt engineering, NoSQL, Docker and GitHub Actions.",
-      travel: 'Every place Victor Vento has been: 41 US states plus DC, Mexico, Canada, Central America and the Caribbean.',
-      links: 'Websites Victor Vento recommends: personal sites, communities and tools.',
+      links: 'Victor Vento outside of work: his flights logged on Flightradar24, his PC games on Steam and his PlayStation trophies on PSNProfiles.',
       contact: 'Get in touch with Victor Vento, software developer in Melbourne, FL: email, GitHub, LinkedIn and more.',
       notFound: 'This page does not exist on victorvento.net.',
     },
@@ -25,7 +24,6 @@ export const en: Content = {
     experience: 'Experience',
     projects: 'Projects',
     skills: 'Skills',
-    travel: 'Travel',
     links: 'Links',
     contact: 'Contact',
   },
@@ -45,8 +43,7 @@ export const en: Content = {
       experience: "where I've worked.",
       projects: "MyPetLogger and other things I've built.",
       skills: 'languages, frameworks and tools.',
-      travel: "places I've been.",
-      links: 'sites worth visiting.',
+      links: 'my flights and games.',
       contact: 'email and profiles.',
     },
     facts: 'Facts',
@@ -200,29 +197,14 @@ export const en: Content = {
     ],
   },
 
-  travel: {
-    intro: "Places I've been. Born in Cuba, living in Melbourne, Florida.",
-    summary: (n) =>
-      `So far: ${n.countries} countries, ${n.usStates} of 50 US states plus DC, ${n.mxStates} of 32 Mexican states and ${n.caProvinces} of 13 Canadian provinces and territories.`,
-    unitedStates: 'United States',
-    mexico: 'Mexico',
-    canada: 'Canada',
-    caribbean: 'Caribbean and Central America',
-    withCities: (region, cities) => `${region} (${cities})`,
-    places: { 'Ciudad de México': 'Mexico City' },
-  },
-
   links: {
-    intro: 'Corners of the internet worth visiting.',
+    intro: 'Where to find me outside of work.',
     items: {
-      'https://dimden.dev/': 'The personal site that inspired an earlier version of this one.',
-      'https://neocities.org/': 'Free hosting for the personal web. Keeping the old internet alive.',
-      'https://32bit.cafe/': 'A community of personal website enthusiasts.',
-      'https://angular.dev/': 'The framework this site is built with.',
-      'https://news.ycombinator.com/': 'My daily dose of tech news.',
+      'https://my.flightradar24.com/victorvento': 'All my flights, logged on a map.',
+      'https://steamcommunity.com/id/victorvento/': 'The PC games I play on Steam.',
+      'https://psnprofiles.com/victorvento': 'My PlayStation games and trophies.',
     },
   },
-
   contact: {
     beforeEmail: 'Have a question, an opportunity, or just want to say hi? Email me at ',
     afterEmail: '. I read every email.',
