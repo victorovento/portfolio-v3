@@ -30,7 +30,9 @@ export class SeoTitleStrategy extends TitleStrategy {
     const data = deepest(state.root).data as SeoData;
     const description = data.description ?? DEFAULT_DESCRIPTION;
     const path = state.url.split(/[?#]/)[0];
-    const url = SITE_URL + (path === '/' ? '/' : path);
+    // Netlify serves each page from its folder and 301s /page to /page/, so
+    // canonical URLs carry the trailing slash.
+    const url = SITE_URL + (path === '/' ? '/' : path.replace(/\/?$/, '/'));
 
     this.title.setTitle(title);
     this.meta.updateTag({ name: 'description', content: description });
